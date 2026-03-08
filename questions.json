@@ -1,0 +1,3042 @@
+[
+  {
+    "q": "What distinguishes the sequential method from other methods of ballast water exchange?",
+    "A": "It can only be used with specialized equipment that is not typically available on vessels.",
+    "B": "It requires minimal adjustments to the ballast water system for efficient operation.",
+    "C": "It relies on complex mixing calculations to ensure compliance with exchange requirements.",
+    "D": "It guarantees the highest efficiency in volumetric exchange, achieving 95% or more.",
+    "correct": "D"
+  },
+  {
+    "q": "What substances are classified under Category X due to their high level of danger to the environment?",
+    "A": "Highly toxic chemicals, certain aggressive solvents, and some organochlorine compounds.",
+    "B": "Most food-grade substances and common household cleaners are categorized as Category X due to their low toxicity.",
+    "C": "Only solid substances can be classified as Category X; liquids are automatically excluded from this classification.",
+    "D": "Chemicals that pose a moderate level of danger and may be regulated but not banned from discharge.",
+    "correct": "A"
+  },
+  {
+    "q": "What distinguishes primary production in coastal zones from that in the open ocean?",
+    "A": "Primary production is limited in coastal zones due to a lack of nutrient circulation.",
+    "B": "Primary production in coastal zones is lower because sunlight is less available than in the open ocean.",
+    "C": "Primary production in the open ocean is higher because it covers a larger area than coastal zones.",
+    "D": "Primary production in coastal zones is higher due to abundant nutrients and constant vertical mixing.",
+    "correct": "D"
+  },
+  {
+    "q": "What is the primary requirement for ships engaged in international voyages under the BWM Convention 2004?",
+    "A": "All ships are required to exchange ballast water in any water body, including coastal regions.",
+    "B": "Only cargo ships are required to follow the Ballast Water Management regulations.",
+    "C": "Ships must manage their ballast water and sediments according to a ship-specific Ballast Water Management Plan.",
+    "D": "Ships must undergo inspections every six months to ensure compliance with international safety standards.",
+    "correct": "C"
+  },
+  {
+    "q": "The purpose of International Convention for Ballast Water Management is:",
+    "A": "To ensure ship’s safety",
+    "B": "To prevent ballast and sediments disposal",
+    "C": "To ensure ship’s stability by taking ballast",
+    "D": "to prevent, mitigate and eliminate the risks to the environment, the health, property and resources, from the harmful hydrobionts and pathogens transported by the ship’s ballast waters.",
+    "correct": "D"
+  },
+  {
+    "q": "What is the maximum amount of residue that may remain in a cargo tank after unloading for products in Categories X, Y, and Z according to the new regulations introduced in Annex II for ships built after 2007?",
+    "A": "One hundred litres.",
+    "B": "Seventy-five litres.",
+    "C": "At least one hundred litres are allowed to remain in the tank after unloading.",
+    "D": "Three hundred litres is the maximum allowed residue for all chemical products.",
+    "correct": "B"
+  },
+  {
+    "q": "Under which conditions is a ship's hull most susceptible to fouling organisms?",
+    "A": "When the ship is moving at speeds of 0-10 knots and has long stop times.",
+    "B": "When the ship is moving quickly at speeds above 10 knots.",
+    "C": "Fouling organisms are more likely to attach when the ship is moving at high speeds.",
+    "D": "Fouling is primarily determined by water temperature and salinity.",
+    "correct": "A"
+  },
+  {
+    "q": "How does maintaining constant tank fullness during flow-through exchange contribute to the efficiency of volumetric exchange?",
+    "A": "Using sequential emptying of tank water can achieve similar exchange efficiency without the need for continuous flow.",
+    "B": "It prevents the need for tank emptying, ensuring a completely stagnant water condition within the tank.",
+    "C": "Volumetric exchange does not occur efficiently if the water is not fully emptied from the tank before replacement.",
+    "D": "It allows for continuous water replacement and achieves a 95% volumetric exchange by pumping three times the tank volume.",
+    "correct": "D"
+  },
+  {
+    "q": "Which of the following organisms is most likely to be harmed by chemicals that settle on the seabed?",
+    "A": "Starfish, which are able to thrive in contaminated sediments",
+    "B": "Worms",
+    "C": "Mussels are unaffected by any chemicals that settle in their habitat",
+    "D": "Sea cucumbers, as they are generally resistant to environmental toxins",
+    "correct": "B"
+  },
+  {
+    "q": "What is an essential element of an approved garbage management plan on a ship?",
+    "A": "A list of recommended garbage-discharge practices suggesting alternatives to incineration and disposal at sea.",
+    "B": "General regulations for waste management on all ships without specific reference to garbage handling equipment.",
+    "C": "Description of mandatory placards informing crew and passengers about discharge rules and restrictions.",
+    "D": "Identification of garbage-collection points is not necessary if proper storage procedures are followed on board.",
+    "correct": "C"
+  },
+  {
+    "q": "Which method of ballast water exchange can achieve 95% volumetric replacement by pumping water through three times the tank volume?",
+    "A": "Dilution exchange",
+    "B": "Flow-through exchange",
+    "C": "Sequential exchange can achieve 95% volumetric replacement without emptying the tank first.",
+    "D": "Ballast water exchange can be achieved by simply filling the ballast tank with ocean water without any specific method.",
+    "correct": "B"
+  },
+  {
+    "q": "What actions should be taken immediately to contain an oil spill detected on a ship?",
+    "A": "Stop cargo operations and allow the oil to leak out until it disperses naturally.",
+    "B": "The crew should contact local coastal authorities before taking any action to contain the spill.",
+    "C": "The ship should wait for instructions from the oil company before responding to the spill.",
+    "D": "Close deck scuppers to prevent oil from entering the sea, stop cargo operations, and deploy SOPEP equipment to contain the spill within the vessel.",
+    "correct": "D"
+  },
+  {
+    "q": "What is the main regulation regarding the disposal of plastics from ships under MARPOL Annex V?",
+    "A": "Plastics can be discharged into the sea as long as the ship is more than 12 nautical miles from shore.",
+    "B": "The absolute prohibition on discharging plastics into the sea applies regardless of the ship’s distance from shore.",
+    "C": "Ships can dispose of plastics by incinerating them onboard without restrictions under MARPOL.",
+    "D": "MARPOL Annex V allows for limited discharges of plastics during emergencies at sea.",
+    "correct": "B"
+  },
+  {
+    "q": "What are the economic consequences of hazardous chemical pollution on fisheries and tourism in coastal areas?",
+    "A": "Chemical pollution primarily enhances the market value of marine products, attracting more consumers to fisheries and tourism.",
+    "B": "Chemical pollution leads to lower catches in fisheries and negatively impacts tourism due to beach closures.",
+    "C": "Chemical pollution can improve consumer confidence in seafood safety, leading to increased sales in the fishing industry.",
+    "D": "Toxic substances in the ocean have no significant effect on the economic activities related to marine resources and tourism.",
+    "correct": "B"
+  },
+  {
+    "q": "The purpose of International Convention for Ballast Water Management is:",
+    "A": "To ensure ship’s safety",
+    "B": "To prevent ballast and sediments disposal",
+    "C": "To ensure ship’s stability by taking ballast",
+    "D": "to prevent, mitigate and eliminate the risks to the environment, the health, property and resources, from the harmful hydrobionts and pathogens transported by the ship’s ballast waters.",
+    "correct": "D"
+  },
+  {
+    "q": "What kind of pollution address MARPOL annex VI",
+    "A": "Of the sea with plastics",
+    "B": "Of the sea with gray and brown water / sewage",
+    "C": "Of the air with ship emitted gases",
+    "D": "Of the sea with organic oils",
+    "correct": "C"
+  },
+  {
+    "q": "Which factor is essential for enhancing the Ship Energy Efficiency Management Plan (SEEMP) through evaluation?",
+    "A": "Constructive feedback from different stages of the SEEMP cycle.",
+    "B": "Feedback collected from other ships only.",
+    "C": "The effectiveness of the SEEMP can be determined solely by monitoring stages without feedback.",
+    "D": "The ship operator must rely on external audits to improve the SEEMP.",
+    "correct": "A"
+  },
+  {
+    "q": "What are common pathways through which oil contamination can occur in segregated ballast tanks (SBTs)?",
+    "A": "Leaks through bulkheads and piping systems can allow oil to contaminate the SBTs.",
+    "B": "Oil cannot contaminate SBTs if the tanks are properly maintained and inspected.",
+    "C": "Oil contamination in SBTs can also occur due to environmental factors such as weather conditions affecting the cargo tanks.",
+    "D": "Oil contamination primarily occurs from the process of washing cargo tanks, which should be avoided with the use of SBTs.",
+    "correct": "A"
+  },
+  {
+    "q": "What discharge requirements govern the disposal of mixed garbage from ships operating outside special areas?",
+    "A": "All garbage, including plastics, may be discharged outside special areas if within certain limits.",
+    "B": "The more stringent discharge requirements apply when garbage is mixed with prohibited substances.",
+    "C": "Ships can discharge any type of garbage outside special areas without any restrictions.",
+    "D": "Discharge regulations only apply to fishing vessels and not to offshore platforms.",
+    "correct": "B"
+  },
+  {
+    "q": "Why is it necessary to pump three times the tank volume for efficient fluid mixing in a tank system?",
+    "A": "Mathematical models show three volumes achieves approximately 95% exchange efficiency due to turbulence and mixing.",
+    "B": "Pumping only one tank volume can achieve complete exchange in a turbulent environment.",
+    "C": "Pumping three times the tank volume prevents all residual water from remaining in dead zones.",
+    "D": "Perfect plug flow conditions are required to achieve effective mixing in a tank system.",
+    "correct": "A"
+  },
+  {
+    "q": "What are the key principles of sustainable development?",
+    "A": "Ensuring that future generations have access to unlimited resources for consumption.",
+    "B": "Combining economic progress with protecting nature and supporting social well-being.",
+    "C": "Sustainable development is primarily focused on reducing population growth globally.",
+    "D": "Sustainable development means prioritizing economic growth over environmental protection.",
+    "correct": "B"
+  },
+  {
+    "q": "The dangerous cargoes as per IMDG code are classified in:",
+    "A": "groups X, Y, Z",
+    "B": "groups A, B, C, D",
+    "C": "Classes from 1 to 9",
+    "D": "As per name list",
+    "correct": "C"
+  },
+  {
+    "q": "SOPEP room stores:",
+    "A": "Materials for cleaning and hygiene",
+    "B": "Materials for cleaning and collecting spilled oil products",
+    "C": "Materials for labeling dangerous goods",
+    "D": "Spare parts and materials for sewage plant",
+    "correct": "B"
+  },
+  {
+    "q": "Garbage Record Book is:",
+    "A": "Ship’s log for recording the disposal at sea, incinerating or giving ashore to garbage collectors different garbage categories",
+    "B": "Books and logs out of use ",
+    "C": "Log book for recording generated on board garbage",
+    "D": "Inventory log for Garbage Room",
+    "correct": "A"
+  },
+  {
+    "q": "What primary consequence results from marine heatwaves in oceans warming significantly due to climate change?",
+    "A": "Coral reefs are experiencing widespread bleaching due to increased ocean temperatures.",
+    "B": "Fish populations are declining sharply as they cannot adapt to the warmer waters.",
+    "C": "Rising ocean temperatures lead to increased plant growth and oxygen levels in marine environments.",
+    "D": "Marine life is thriving despite the warmer ocean temperatures and heat stress.",
+    "correct": "A"
+  },
+  {
+    "q": "Which convention establishes minimum safety standards in the construction, equipment, and operation of merchant ships?",
+    "A": "SOLAS - The International Convention for the Safety of Life at Sea",
+    "B": "MARPOL - The International Convention for the Prevention of Pollution from Ships establishes guidelines for operational safety on ships.",
+    "C": "STCW sets safety standards for ships, but does not pertain to their construction or equipment.",
+    "D": "FAL - Convention on Facilitation of International Maritime Traffic focuses on reducing delays in maritime procedures.",
+    "correct": "A"
+  },
+  {
+    "q": "What are the primary human actions contributing to climate change?",
+    "A": "Natural factors like volcanic eruptions and changes in solar activity are the sole causes of the climate changes we’re observing today.",
+    "B": "Human-produced greenhouse gases, particularly carbon dioxide and methane, are the main drivers of the current warming trend.",
+    "C": "The increase in human population alone is the primary cause of climate change, without considering greenhouse gas emissions.",
+    "D": "The melting of ice caps solely results from natural cycles without any human influence.",
+    "correct": "B"
+  },
+  {
+    "q": "As per International Convention for Ballast Water Management, invasive species are:",
+    "A": "species at the top of the food chains",
+    "B": "Organisms that can only be destroyed by chemical substances",
+    "C": "which, finding a new habitat begin to mass reproduce and permanently inhabit the area and dislodge the local species",
+    "D": "Plankton destroying organisms",
+    "correct": "C"
+  },
+  {
+    "q": "What is required for all oil tankers above 150 GT and all other commercial ships above 400 GT in relation to oil pollution prevention?",
+    "A": "To maintain an Oil Record Book that documents every operational aspect of the ship regardless of size.",
+    "B": "To maintain an Oil Record Book Part I, used for recording engine‑room operations.",
+    "C": "Oil tankers above 150 GT do not need to maintain any record book if they are not currently carrying oil.",
+    "D": "All oil tankers must undergo mandatory training on oil pollution prevention regardless of size.",
+    "correct": "B"
+  },
+  {
+    "q": "What role do salt marshes play in coastal ecosystems regarding water quality?",
+    "A": "They act as natural filters, trapping excess nutrients from coastal waters.",
+    "B": "They significantly contribute to biodiversity by providing habitats for various marine animals.",
+    "C": "Salt marshes primarily serve as breeding grounds for many fish species but do not affect water quality.",
+    "D": "Salt marshes are unable to support any plant life due to the high salinity of the soil.",
+    "correct": "A"
+  },
+  {
+    "q": "Garbage Management Plan is required by:",
+    "A": "MARPOL Annex II",
+    "B": "MARPOL Annex V",
+    "C": "MARPOL Annex IV",
+    "D": "MARPOL Annex I",
+    "correct": "B"
+  },
+  {
+    "q": "Which safety feature is mandated under Annex I for new tankers to help prevent oil spills during accidents?",
+    "A": "Single-hull construction with reinforced materials",
+    "B": "Tankers are required to have a single-hull design for improved buoyancy",
+    "C": "Mandatory double-hull construction",
+    "D": "Tankers are allowed to operate without any specific safety features under international regulations",
+    "correct": "C"
+  },
+  {
+    "q": "Which operations must be recorded in the Ballast Water Record Book according to the Convention?",
+    "A": "Ballast water uptake, circulation, exchange, treatment, discharge, accidental discharge, exemptions invoked, and system failures.",
+    "B": "Only the ballast water uptake, exchange, treatment, and discharge operations must be recorded in the Ballast Water Record Book.",
+    "C": "The Ballast Water Record Book does not require the recording of accidental discharges under any circumstances.",
+    "D": "Only routine inspections require the recording of ballast water operations, without needing to maintain a separate record book.",
+    "correct": "A"
+  },
+  {
+    "q": "What role do viruses play in marine ecosystems as recycling agents?",
+    "A": "Viruses only cause diseases in marine life and do not contribute to nutrient cycling in the ocean.",
+    "B": "Viruses infect phytoplankton and bacteria, causing cell breakdown that releases organic matter back into the water, which serves as food for other microorganisms.",
+    "C": "Viruses accumulate nutrients in the ocean instead of breaking down cells, resulting in increased nutrient availability for other organisms.",
+    "D": "Viruses break down pollutants in the ocean, cleaning the water and improving the health of marine ecosystems.",
+    "correct": "B"
+  },
+  {
+    "q": "Under which conditions may water added for flushing or ballasting be discharged at sea from a Category X tank after it has been cleaned?",
+    "A": "The ship must be making way at a minimum speed of seven knots, be at least twelve nautical miles from land, and the water depth must exceed twenty‑five metres.",
+    "B": "The ship can discharge any water at sea once it has left the port, regardless of speed or distance from land.",
+    "C": "Water may be discharged at sea only if the ship is stationary and within five nautical miles from land.",
+    "D": "Water can be discharged at sea if the concentration of the substance is below 1 percent after cleaning the tank.",
+    "correct": "A"
+  },
+  {
+    "q": "SOPEP ( Shipboard Oil Pollution Emergency Plan ) is required by:",
+    "A": "MARPOL convention",
+    "B": "MARPOL Annex I",
+    "C": "MARPOL Annex II",
+    "D": "MARPOL Annex III",
+    "correct": "B"
+  },
+  {
+    "q": "Oil Record Book is required by:",
+    "A": "MARPOL convention",
+    "B": "MARPOL Annex IV",
+    "C": "MARPOL Annex I",
+    "D": "MARPOL Annex V",
+    "correct": "C"
+  },
+  {
+    "q": "What is the required frequency of documentation entries in the Garbage Record Book for vessels of 100 GT and above?",
+    "A": "Entries must cover every waste-management operation, including deliveries to port reception facilities, transfers, incineration, permitted discharges at sea, and exceptional losses, and be recorded at the time of each event.",
+    "B": "Entries can be logged weekly, regardless of actual operations conducted on the vessel.",
+    "C": "The record book only needs to be kept for one year on board.",
+    "D": "The document can be maintained as a digital file instead of a physical record book.",
+    "correct": "A"
+  },
+  {
+    "q": "What distinguishes modern pollution response techniques in marine environments from traditional methods?",
+    "A": "Traditional pollution response methods are always more effective than modern techniques because they have been used for a longer time.",
+    "B": "Modern pollution response techniques primarily focus on responding to oil spills, neglecting other types of pollution.",
+    "C": "Modern pollution response techniques are effective only for oil spills and do not apply to other marine contaminants.",
+    "D": "Modern pollution response techniques address multiple contaminant types through specialized treatment methods that accelerate natural degradation processes.",
+    "correct": "D"
+  },
+  {
+    "q": "What is the key operational requirement for the successful maintenance of a sewage treatment plant on a ship?",
+    "A": "Only non-biodegradable materials should be avoided when flushing in a sewage treatment plant.",
+    "B": "Crew members must understand how to maintain the biological balance inside the STP.",
+    "C": "Crew members can operate the STP without any training as it is similar to basic disinfection units.",
+    "D": "Sewage treatment plants function effectively without any input from crew members once installed.",
+    "correct": "B"
+  },
+  {
+    "q": "How does marine litter negatively affect the economy of coastal communities?",
+    "A": "By driving tourists away and increasing cleanup costs, which reduce local business earnings.",
+    "B": "By reducing the health of marine wildlife, which in turn decreases fishing opportunities for local fishermen.",
+    "C": "Marine litter only harms wildlife and does not impact human economic activities.",
+    "D": "Marine litter increases the number of tourists who are interested in ecological conservation efforts.",
+    "correct": "A"
+  },
+  {
+    "q": "What effect do floating chemicals have on oceanic surface-dwelling organisms such as seabirds and plankton?",
+    "A": "Floating chemicals decrease the temperature of the water, which protects marine life.",
+    "B": "They enhance the growth of surface-dwelling organisms by providing nutrients.",
+    "C": "Floating chemicals solely harm seabirds but do not impact plankton.",
+    "D": "They disrupt oxygen exchange and can affect the health of these organisms.",
+    "correct": "D"
+  },
+  {
+    "q": "What distinguishes the food chain structure between coastal waters and the open ocean?",
+    "A": "In the open ocean, food chains are shorter due to lower energy availability compared to coastal waters.",
+    "B": "Open ocean ecosystems are more productive because they support larger species at higher trophic levels.",
+    "C": "Coastal waters have shorter food chains with usually around four trophic levels, whereas the open ocean has longer food chains with around six levels.",
+    "D": "Coastal waters have larger phytoplankton leading to shorter food chains due to reduced energy losses at each level.",
+    "correct": "C"
+  },
+  {
+    "q": "What measures must passenger ships take regarding sewage discharge when operating in the Baltic Sea, classified as a special area under MARPOL Annex IV?",
+    "A": "Ships are allowed to discharge untreated sewage in the Baltic Sea during specific times of the year.",
+    "B": "Discharge of untreated sewage is completely prohibited, and ships must retain sewage or treat it using an approved sewage treatment plant.",
+    "C": "Passenger ships can freely discharge some sewage in the Baltic Sea if they are far from the coastline.",
+    "D": "Passing ships are permitted to discharge any type of wastewater into the open ocean without restrictions based on water quality.",
+    "correct": "B"
+  },
+  {
+    "q": "What is the main responsibility of shipowners under the Energy Efficiency Existing Ship Index (EEXI)?",
+    "A": "The EEXI requires shipyards to upgrade older vessels to improve energy efficiency.",
+    "B": "Shipowners are responsible for designing ships to reduce carbon emissions according to EEXI standards.",
+    "C": "Shipowners must ensure their vessels meet the required energy efficiency standards.",
+    "D": "The EEXI applies exclusively to newly built ships and does not affect older vessels.",
+    "correct": "C"
+  },
+  {
+    "q": "What are the key requirements under MARPOL Annex VI regarding the management of ozone-depleting substances (ODS) on ships?",
+    "A": "Deliberate emissions of ODS are allowed if not in significant quantities, and new installations containing HCFCs are permitted after January 2020.",
+    "B": "Deliberate emissions of ODS are prohibited and new installations containing ODS are not allowed, with exceptions for HCFCs until January 2020.",
+    "C": "Only newly installed refrigeration systems on ships need to comply with MARPOL Annex VI regulations concerning ODS management.",
+    "D": "Ships are encouraged to minimize their use of all types of refrigerants without specific protocols for ozone-depleting substances.",
+    "correct": "B"
+  },
+  {
+    "q": "What is required for ships to ensure compliance when changing from high-sulfur fuel to low-sulfur fuel in Emission Control Areas (ECAs)?",
+    "A": "Ships are not allowed to carry any fuel types while navigating through Emission Control Areas.",
+    "B": "Detailed written procedures, sufficient time for system flushing, and accurate record keeping before entering ECAs.",
+    "C": "Changeover must be completed after exiting an ECA, regardless of compliance strategy.",
+    "D": "Ships can use high-sulfur fuel without any procedures as long as they have a scrubber installed.",
+    "correct": "B"
+  },
+  {
+    "q": "What are some of the main cargoes transported by sea that are crucial for global security?",
+    "A": "Only food is transported by sea for global security",
+    "B": "Automobiles and electronics",
+    "C": "Grain and energy products",
+    "D": "Grain and oil",
+    "correct": "D"
+  },
+  {
+    "q": "Who on board can autorize garbage disposal into the sea",
+    "A": "Only the Master",
+    "B": "The bosun",
+    "C": "The authorized person as per Garbage Management Plan",
+    "D": "The OOW",
+    "correct": "C"
+  },
+  {
+    "q": "What is the main goal of the Convention regarding ballast water and sediment management?",
+    "A": "To fully eliminate the use of ballast water in ships.",
+    "B": "To prevent, reduce, and ultimately eliminate the transfer of harmful aquatic organisms and pathogens.",
+    "C": "The Convention requires all ships to use only fresh water for ballast.",
+    "D": "The Convention allows unlimited transfer of organisms as long as states agree on it.",
+    "correct": "B"
+  },
+  {
+    "q": "What are the common protective measures implemented in Particularly Sensitive Sea Areas (PSSAs) to ensure safe navigation and environmental protection?",
+    "A": "Areas to be avoided, mandatory routing, position-reporting requirements, and recommended routes.",
+    "B": "All PSSAs require the same protective measures regardless of their unique ecological features.",
+    "C": "Areas to be monitored, optional routing, and position-reporting recommendations that are common in all sea areas.",
+    "D": "All PSSAs rely solely on voluntary measures and do not impose any mandatory regulations.",
+    "correct": "A"
+  },
+  {
+    "q": "How does the removal of a key species from a food web affect the stability of the ecosystem?",
+    "A": "It leads to an immediate increase in the populations of all remaining species, boosting overall productivity.",
+    "B": "It can trigger dramatic shifts, disrupting the balance throughout the entire ecosystem.",
+    "C": "It may cause minimal changes, allowing other species to maintain stability in the ecosystem.",
+    "D": "The removal of a key species has no significant impact on the other species in the ecosystem.",
+    "correct": "B"
+  },
+  {
+    "q": "What is the primary focus of Annex IV of the MARPOL convention?",
+    "A": "management of hazardous cargoes",
+    "B": "management of noxious liquid substances carried in bulk",
+    "C": "pollution from ship-generated sewage",
+    "D": "regulation of air pollution from ships",
+    "correct": "C"
+  },
+  {
+    "q": "What mechanisms do ships use to minimize marine pollution during their operations?",
+    "A": "Ships rely solely on technical systems to eliminate all forms of marine pollution without the need for crew involvement.",
+    "B": "Proper crew training and maintenance of equipment are secondary factors that do not significantly affect pollution prevention on ships.",
+    "C": "Ships are designed and equipped to minimize leaks and spills, treat wastewater, and manage solid waste in accordance with international standards such as MARPOL Annexes I–V.",
+    "D": "Ships only produce pollution through oil spills during transport, which are the primary focus of international regulations.",
+    "correct": "C"
+  },
+  {
+    "q": "What international legal framework governs the use of marine spaces and includes provisions for protecting the marine environment?",
+    "A": "The United Nations Convention on the Law of the Sea (UNCLOS)",
+    "B": "UNCLOS primarily focuses on fishing rights rather than the broader use of marine spaces.",
+    "C": "The International Maritime Organization (IMO) provides rules specifically for shipping activities.",
+    "D": "The United Nations Environmental Program (UNEP)",
+    "correct": "A"
+  },
+  {
+    "q": "What is the purpose of HONG KONG convention (The international convention for safe and environmentally friendly recycling on ships)",
+    "A": "After the end of the operational period, the ships will go to recycling facilities",
+    "B": "Ships, when recycled at the end of their useful life, do not pose unnecessary risks to human health, safety and the environment",
+    "C": "The materials from the recycling can be used",
+    "D": "Non of above",
+    "correct": "B"
+  },
+  {
+    "q": "What is the primary purpose of the Western European PSSA in relation to maritime traffic?",
+    "A": "To reduce the likelihood of incidents and pollution through a mandatory reporting system for ships.",
+    "B": "To enhance the speed of maritime traffic by reducing routes for tankers.",
+    "C": "The PSSA is mainly focused on increasing fishing activities in the region.",
+    "D": "The PSSA aims to expedite shipping routes to facilitate global trade.",
+    "correct": "A"
+  },
+  {
+    "q": "What impact does the chemical makeup of crude oil products have on their behavior when spilled in the ocean?",
+    "A": "The chemical makeup of crude oil products directly affects their price and market value, not their environmental behavior in water.",
+    "B": "The chemical makeup does not affect the behavior of crude oil products in the ocean; all products behave similarly regardless of their composition.",
+    "C": "The chemical makeup determines how quickly the products evaporate or break down in seawater, affecting their environmental impact.",
+    "D": "The chemical makeup influences the amount of energy produced by each product when burned, not their behavior in seawater.",
+    "correct": "C"
+  },
+  {
+    "q": "Which consequence of transporting ballast water has the most significant impact on marine ecosystems?",
+    "A": "Alien species can never reproduce in a new environment and will always die off.",
+    "B": "The introduction of alien species that can outcompete native species, destabilizing ecosystems.",
+    "C": "The introduction of native species that can thrive in new environments and alter ecosystems.",
+    "D": "Shipping routes significantly reduce the number of native species in marine ecosystems, leading to ecological collapse.",
+    "correct": "B"
+  },
+  {
+    "q": "How does Underwater Radiated Noise (URN) disrupt the communication and navigation of marine mammals, fish, and invertebrates in the ocean environment?",
+    "A": "URN primarily impacts only marine mammals and has no significant effect on fish communication or behavior.",
+    "B": "URN disrupts communication and navigation in marine mammals such as whales and dolphins by masking their vocalizations and causing stress.",
+    "C": "URN is beneficial to marine life as it helps them to navigate better and communicate more effectively.",
+    "D": "Underwater Radiated Noise is caused by natural phenomena such as volcanic eruptions and underwater earthquakes rather than human activities.",
+    "correct": "B"
+  },
+  {
+    "q": "What are the primary challenges for vessels navigating the Bonifacio Strait?",
+    "A": "Strong currents, shallow areas, and submerged rocks make navigation challenging.",
+    "B": "Complex underwater landscapes and calm seas facilitate easy navigation through the strait.",
+    "C": "Strong winds and fog are the main navigational challenges in the Bonifacio Strait.",
+    "D": "The Bonifacio Strait has no navigational challenges due to its protected status.",
+    "correct": "A"
+  },
+  {
+    "q": "International Convention on the Control of the ship's anti-fouling systems prohibits the use of:",
+    "A": "the harmful fouling on ships",
+    "B": "Carbon-metal compounds",
+    "C": "Phosphonate compounds",
+    "D": "Organotin compounds ",
+    "correct": "D"
+  },
+  {
+    "q": "Which characteristic distinguishes the D-2 ballast water performance standard from D-1?",
+    "A": "Ballast water regulations are primarily focused on the types of ships rather than water treatment methods.",
+    "B": "Both D-1 and D-2 require replacement of ballast water to meet environmental regulations.",
+    "C": "D-2 establishes organism concentration limits for discharged ballast water, while D-1 relies on water exchange.",
+    "D": "D-2 requires ships to treat ballast water only if the water originates from polluted areas.",
+    "correct": "C"
+  },
+  {
+    "q": "Oil Record Book is required for:",
+    "A": "All tankers bigger than 150 tons and all other ships bigger than 400 tons",
+    "B": "All ships",
+    "C": "All tankers bigger than 100 tons and all other ships bigger than 300 tons",
+    "D": "All tankers",
+    "correct": "A"
+  },
+  {
+    "q": "Garbage Record Book is required by:",
+    "A": "SOLAS convention",
+    "B": "MARPOL Annex III",
+    "C": "MARPOL Annex IV",
+    "D": "MARPOL Annex V",
+    "correct": "D"
+  },
+  {
+    "q": "What is the primary environmental challenge faced in managing the Wadden Sea region?",
+    "A": "The primary challenge is simply reducing maritime traffic to prevent accidents.",
+    "B": "Ensuring that maritime traffic is always prioritized over environmental protection.",
+    "C": "Maintaining consistent shipping schedules regardless of weather conditions.",
+    "D": "Balancing safe navigation with the protection of sensitive habitats.",
+    "correct": "D"
+  },
+  {
+    "q": "How does the sequential method of ballast water exchange ensure that the resulting ballast water contains a high percentage of ocean water?",
+    "A": "The sequential method works by taking a portion of the original ballast water and mixing it with ocean water to reach a 95% exchange.",
+    "B": "By completely pumping out ballast tanks and then refilling with ocean water, resulting in at least 95% ocean water in the ballast.",
+    "C": "Ballast water exchange is effective only in specific sea conditions due to variations in water temperature and salinity.",
+    "D": "The sequential method can leave a significant amount of original ballast water if the tanks are not completely emptied first.",
+    "correct": "B"
+  },
+  {
+    "q": "Which convention requires flag states to ensure that their flagged ships comply with minimum safety standards in maritime operations?",
+    "A": "MARPOL - The International Convention for the Prevention of Pollution from Ships mandates environmental protections but does not directly address safety standards.",
+    "B": "ISM Code - The International Safety Management (ISM) Code provides guidelines for ship safety management but does not set minimum safety standards.",
+    "C": "SOLAS - The International Convention for the Safety of Life at Sea.",
+    "D": "STCW - The International Convention on Standards of Training, Certification and Watchkeeping for Seafarers focuses solely on training standards, not safety standards for ships.",
+    "correct": "C"
+  },
+  {
+    "q": "What type of waste is primarily associated with routine operations of vessels in the shipping industry?",
+    "A": "Exclusively solid waste generated from food scraps and operational processes.",
+    "B": "The primary concern of ship pollution is the noise generated by operations and its effects on marine animals.",
+    "C": "Oil‑contaminated waste including used lubricants and bilge water.",
+    "D": "Waste from container loading and unloading processes at port facilities.",
+    "correct": "C"
+  },
+  {
+    "q": "Which method contributes significantly to oil pollution in the ocean during routine shipping operations?",
+    "A": "Leaks from oil tankers and shipping operations.",
+    "B": "Oil pollution is mainly caused by recreational boating and pleasure crafts.",
+    "C": "Oil pollution occurs primarily due to natural oil seepage from the ocean floor.",
+    "D": "Oil spills from large tanker accidents are the only significant source of oil pollution in the ocean.",
+    "correct": "A"
+  },
+  {
+    "q": "Garbage Receipt is:",
+    "A": "Outdated medical receipt",
+    "B": "Invoice for garbage given ashore",
+    "C": "Receipt for the quantities by categories given ashore to garbage collector",
+    "D": "Outdated trash receipt",
+    "correct": "C"
+  },
+  {
+    "q": "What role do mangrove forests play in coastal ecosystems in relation to marine biodiversity?",
+    "A": "Mangrove forests only act as nurseries for marine life in freshwater ecosystems that don't experience tidal effects.",
+    "B": "Mangrove forests provide sheltered habitats that serve as nurseries for marine life, such as fish and crustaceans, before they move to open waters.",
+    "C": "Mangrove forests primarily function to support terrestrial biomes and do not influence marine life.",
+    "D": "Mangrove forests are not significant for marine biodiversity because marine life thrives better in deeper oceanic environments.",
+    "correct": "B"
+  },
+  {
+    "q": "When spotting petroleum products floating in the sea or oil spill on board, everyone is obliged to:",
+    "A": "To inform immediately his superior or OOW",
+    "B": "After completion his job or watch to inform some officer",
+    "C": "To start general alarm",
+    "D": "No obligation",
+    "correct": "A"
+  },
+  {
+    "q": "What is the primary factor leading to the ongoing increase in global CO₂ emissions?",
+    "A": "The burning of fossil fuels for energy production, transportation, and industrial activities.",
+    "B": "The drop in CO₂ emissions during the COVID-19 lockdowns permanently reduced global carbon footprints.",
+    "C": "The release of CO₂ emissions from deforestation and agriculture.",
+    "D": "The increased use of renewable energy sources like wind and solar power.",
+    "correct": "A"
+  },
+  {
+    "q": "What is primarily responsible for the dramatic changes in global temperatures over the past century according to scientists?",
+    "A": "The dramatic changes in global temperatures are part of a normal natural cycle that occurs over centuries.",
+    "B": "Human activity, such as burning fossil fuels and deforestation, is primarily responsible for the dramatic changes in global temperatures over the past century.",
+    "C": "Natural causes, like volcanic eruptions and solar radiation, have contributed significantly to the global temperature changes over the last century.",
+    "D": "The changes in global temperatures are largely due to natural variations in the Earth's climate system, such as Milankovitch cycles.",
+    "correct": "B"
+  },
+  {
+    "q": "What term is used in the Ballast Water Management Convention to define species that can cause ecological and economic harm when transported via ballast water?",
+    "A": "All introduced species can survive and thrive in new environments without causing harm",
+    "B": "Non-native species that thrive in new environments",
+    "C": "All species introduced to new environments benefit local ecosystems",
+    "D": "Harmful aquatic organisms and pathogens",
+    "correct": "D"
+  },
+  {
+    "q": "What was the primary way that early human communities interacted with their natural environment?",
+    "A": "They completely exploited natural resources without any regard for their recovery.",
+    "B": "They created permanent settlements that permanently altered the landscape and ecosystems.",
+    "C": "They relied solely on advanced technology to manage natural resources effectively.",
+    "D": "They used natural resources in amounts that ecosystems could easily recover from.",
+    "correct": "D"
+  },
+  {
+    "q": "How do iron ore spills specifically affect seabed recovery operations in marine environments?",
+    "A": "Iron ore spills are absorbed by fish and marine life, preventing significant environmental impact.",
+    "B": "Iron ore spills can be absorbed by seabed flora, thus easing recovery operations.",
+    "C": "Iron ore spills sink rapidly, making seabed recovery difficult.",
+    "D": "Iron ore spills cause immediate chemical pollution, harming water quality for aquatic organisms.",
+    "correct": "C"
+  },
+  {
+    "q": "Which convention establishes measures for dealing with marine oil pollution incidents nationally and through cooperation with other countries?",
+    "A": "The OPRC-HNS Protocol is only applicable to land-based pollution incidents.",
+    "B": "Convention on the Prevention of Marine Pollution by Dumping of Wastes and Other Matter 1972 (London Convention)",
+    "C": "The International Convention for the Control and Management of Ships' Ballast Water and Sediments (BWM) addresses pollution from ballast water exclusively.",
+    "D": "International Convention on Oil Pollution Preparedness, Response and Co-operation (OPRC)",
+    "correct": "D"
+  },
+  {
+    "q": "What is the primary factor contributing to the increase in methane emissions since 2007?",
+    "A": "Increased livestock farming, particularly dairy cows, leading to higher methane emissions.",
+    "B": "Only human activities, such as fossil fuel extraction, are responsible for the rise in methane emissions.",
+    "C": "The warming of wetlands and permafrost regions releasing trapped methane into the atmosphere.",
+    "D": "The reduction of deforestation has caused an increase in methane emissions as more organic matter decomposes in landfills.",
+    "correct": "C"
+  },
+  {
+    "q": "Which practices are essential for ensuring safe shipping in clean waters?",
+    "A": "Preventive measures eliminate all forms of pollution, so training and maintenance are unnecessary.",
+    "B": "Implementing strict punishments for crews without providing education on waste management policies.",
+    "C": "Only using liquid waste handling practices while ignoring solid and gaseous waste.",
+    "D": "Clear, practical rules and technical requirements for the environmentally responsible handling of waste.",
+    "correct": "D"
+  },
+  {
+    "q": "What does the \"three-plus-one\" categorization system help determine in relation to hazardous and noxious liquid substances at sea?",
+    "A": "It is used to classify substances based on their toxicity levels in human health only.",
+    "B": "The level of protection required for the crew handling the substances.",
+    "C": "The level of risk each substance poses to the marine environment and to human health.",
+    "D": "It categorizes substances based solely on their physical state rather than their environmental risk.",
+    "correct": "C"
+  },
+  {
+    "q": "What must vessels constructed on or after January 1, 2016, comply with to operate in NOx Emission Control Areas (ECAs)?",
+    "A": "Tier III standards",
+    "B": "Tier II standards",
+    "C": "Vessels constructed on or after January 1, 2016 must have engines that operate on renewable energy.",
+    "D": "Only ships constructed before January 1, 2016 need to comply with Tier III standards.",
+    "correct": "A"
+  },
+  {
+    "q": "Which process is primarily involved in preventing harmful organisms from entering a ship's ballast tanks?",
+    "A": "Chemical treatment of cargo",
+    "B": "Routine cleaning of the ship's hull",
+    "C": "Ballast-water management",
+    "D": "Ballast water naturally purifies itself during storage",
+    "correct": "C"
+  },
+  {
+    "q": "Which area was designated as a Particularly Sensitive Sea Area (PSSA) in 1990?",
+    "A": "The Wadden Sea, Denmark, Germany, Netherlands was designated as a PSSA in 2002.",
+    "B": "The sea around the Florida Keys, United States",
+    "C": "The Great Barrier Reef, Australia",
+    "D": "The Galapagos Archipelago, Ecuador was designated as a PSSA before 1990.",
+    "correct": "C"
+  },
+  {
+    "q": "Under which conditions should a vessel inform port state authorities of a ballast water management system (BWMS) failure?",
+    "A": "Before arrival at the port if there is an equipment failure.",
+    "B": "Only if the BWMS is not functioning at all.",
+    "C": "After arrival at the port if there is an equipment failure.",
+    "D": "When the vessel has not undergone any recent inspections for compliance.",
+    "correct": "A"
+  },
+  {
+    "q": "What health risks can exposure to evaporating chemicals from water spills pose to ship crews?",
+    "A": "Poisoning, respiratory irritation, and other health problems.",
+    "B": "Only affects the health of underwater organisms, not people near the spill.",
+    "C": "It causes no health risks to anyone, only environmental damage.",
+    "D": "Such exposure leads to an increase in water contamination harming fish populations.",
+    "correct": "A"
+  },
+  {
+    "q": "What are the three interconnected elements of sustainable development?",
+    "A": "social, environmental, and governmental",
+    "B": "social, environmental, and economic",
+    "C": "environmental, economic, and technological",
+    "D": "social, political, and economic",
+    "correct": "B"
+  },
+  {
+    "q": "Garbage on board is collected and stored in:",
+    "A": "Single container on weather deck",
+    "B": "Separated by categories in plastic bags in colored containers in Garbage Room as per Garbage Management Plan",
+    "C": "Inside incinerator room",
+    "D": "Inside empty rooms",
+    "correct": "B"
+  },
+  {
+    "q": "What distinguishes the ballast water management requirements for ships from alternative management methods accepted by the IMO Marine Environment Protection Committee?",
+    "A": "All ships are allowed to use any method for managing ballast water as long as they document it in the Ballast Water Record Book.",
+    "B": "Only ships that follow the ballast water management requirements are allowed to use alternative methods for management purposes.",
+    "C": "Ballast water management requirements are specific actions that must be followed to protect the environment, while alternative methods can be different but must offer equivalent protection.",
+    "D": "Ballast water management requirements do not differ from general environmental protection protocols applicable to all marine vessels.",
+    "correct": "C"
+  },
+  {
+    "q": "What criteria are used to determine whether a region qualifies as a Particularly Sensitive Sea Area (PSSA)?",
+    "A": "Ecological factors, such as rare ecosystems and high biodiversity.",
+    "B": "Any area with historical maritime significance qualifies as a PSSA.",
+    "C": "Only regions with endangered species can be recognized as a PSSA.",
+    "D": "Regions must have significant economic resources to be considered for PSSA designation.",
+    "correct": "A"
+  },
+  {
+    "q": "What is the first critical step in implementing the Ship Energy Efficiency Management Plan (SEEMP)?",
+    "A": "Planning",
+    "B": "Monitoring the ship's energy consumption continuously",
+    "C": "Analysis of fuel efficiency",
+    "D": "Implementation of SEEMP can begin without any preliminary planning.",
+    "correct": "A"
+  },
+  {
+    "q": "How does the Hong Kong Convention address the recycling of ships in relation to hazardous materials?",
+    "A": "The Hong Kong Convention applies to all ships, including those under 500 gross tonnes, regardless of their service.",
+    "B": "It requires the development of an Inventory of Hazardous Materials to minimize dangers to human health and the environment.",
+    "C": "The convention permits ship recycling in any country without needing to meet environmental standards.",
+    "D": "It allows for the unrestricted use of hazardous materials in ship recycling, promoting flexibility for recycling facilities.",
+    "correct": "B"
+  },
+  {
+    "q": "What is the regulation regarding the discharge of untreated sewage from ships near land?",
+    "A": "Untreated sewage may be discharged only when the ship is at least ten nautical miles from the nearest land.",
+    "B": "Untreated sewage may only be discharged when the ship is more than twelve nautical miles from the nearest land.",
+    "C": "Untreated sewage is allowed to be discharged at any distance from land as long as it is treated with a maceration unit.",
+    "D": "Untreated sewage can be discharged anywhere in the sea without restrictions.",
+    "correct": "B"
+  },
+  {
+    "q": "Which process is specifically involved in eliminating harmful living organisms and pathogens from ballast water on ships?",
+    "A": "Ballast-water management",
+    "B": "Ballast uptake",
+    "C": "Ballast water is only used for stability and does not involve managing organisms",
+    "D": "Ocean water treatment systems",
+    "correct": "A"
+  },
+  {
+    "q": "What was a major outcome of the MARPOL Convention concerning oil spills from ships?",
+    "A": "The MARPOL Convention led to the implementation of stricter regulations that significantly reduced oil pollution from ships.",
+    "B": "The MARPOL Convention resulted in the total elimination of oil spills from ships since its adoption.",
+    "C": "The MARPOL Convention was primarily focused on reducing plastic pollution from shipping activities.",
+    "D": "The MARPOL Convention only addressed oil spills from large tankers, neglecting smaller vessels.",
+    "correct": "A"
+  },
+  {
+    "q": "Which method is considered environmentally friendly for cleaning oil spills?",
+    "A": "Manual Cleanup",
+    "B": "Bioremediation",
+    "C": "In-situ Burning is the most environmentally friendly method for cleaning oil spills.",
+    "D": "Chemical dispersants are the best choice for oil spill cleanup.",
+    "correct": "B"
+  },
+  {
+    "q": "Which reason contributes significantly to the operational pollution from maritime transport in European waters?",
+    "A": "Most pollution from maritime transport is caused by accidents rather than operational discharges.",
+    "B": "Around 80% of pollution linked to maritime transport comes from everyday discharges of oily residues and wash water.",
+    "C": "Pollution primarily comes from industrial waste discharged directly into the sea from coastal cities.",
+    "D": "Operational pollution is mostly due to oil spills that exceed 10,000 tonnes each.",
+    "correct": "B"
+  },
+  {
+    "q": "International Air Pollution Prevention Certificate (IAPPC) is required by:",
+    "A": "MARPOL Annex II",
+    "B": "MARPOL Annex I",
+    "C": "MARPOL Annex VI",
+    "D": "MARPOL Annex V",
+    "correct": "C"
+  },
+  {
+    "q": "What is the primary way that commercial ships contribute to marine litter in the ocean?",
+    "A": "By improperly managing their waste, which includes throwing packaging overboard and losing equipment during operations.",
+    "B": "Marine litter is primarily caused by natural processes, such as the decomposition of organic materials from marine life.",
+    "C": "By managing their waste properly and ensuring that no debris is thrown overboard.",
+    "D": "Commercial ships do not contribute to marine litter since they are regulated and must follow environmental standards.",
+    "correct": "A"
+  },
+  {
+    "q": "If drops, leaks or spills of oils are noticed on the deck or inside hull or superstructure, everyone should:",
+    "A": "No obligations",
+    "B": "On the end of the work to inform the bosun",
+    "C": "Immediately notify OOW or superior and take measures to stop the leak, prevent the spread of the spill",
+    "D": "Oblige to clean without disturbing other crew rest",
+    "correct": "C"
+  },
+  {
+    "q": "International Convention on the Control of the ship's anti-fouling systems prohibits the use of:",
+    "A": "the harmful fouling on ships",
+    "B": "Organotin compounds",
+    "C": "Phosphonate compounds",
+    "D": "Carbon-metal compounds",
+    "correct": "B"
+  },
+  {
+    "q": "What environmental risk is significantly threatening the coral reefs in the Jomard Passage?",
+    "A": "The coral reefs in the Jomard Passage are thriving and unaffected by human activities.",
+    "B": "Only physical destruction of reef structures poses a significant threat to the marine life in the Jomard Passage.",
+    "C": "Oil spills and physical destruction of reef structures from ship groundings.",
+    "D": "Overfishing is the primary environmental risk affecting marine ecosystems globally.",
+    "correct": "C"
+  },
+  {
+    "q": "What determines the ecological impact of a chemical substance in the marine environment?",
+    "A": "The ecological impact of a chemical substance is solely dependent on its toxicity regardless of its behavior in the environment.",
+    "B": "The temperature of the water is the most crucial factor affecting a chemical's behavior in the marine environment.",
+    "C": "The behavioral group to which the chemical belongs: evaporators, floaters, dissolvers, or sinkers.",
+    "D": "The concentration of the chemical in ocean water is the primary factor influencing its ecological impact.",
+    "correct": "C"
+  },
+  {
+    "q": "What biochemical adaptations are necessary for organisms to survive in the deep ocean's extreme conditions?",
+    "A": "Adaptations that allow organisms to thrive in warm, nutrient-rich waters instead of cold, nutrient-poor conditions.",
+    "B": "All organisms in the deep ocean have fast metabolisms, allowing them to grow quickly despite the extreme conditions.",
+    "C": "Specialized biochemical adaptations that allow cells to function under hundreds of atmospheres of pressure.",
+    "D": "Organisms primarily rely on photosynthesis for survival even in the dark depths of the ocean.",
+    "correct": "C"
+  },
+  {
+    "q": "Garbage Receipt is:",
+    "A": "Receipt for the quantities by categories given ashore to garbage collector",
+    "B": "Invoice for garbage given ashore",
+    "C": "Outdated medical receipt",
+    "D": "Outdated trash receipt",
+    "correct": "A"
+  },
+  {
+    "q": "For labeling of dangerous good pack/container is used:",
+    "A": "Free form label with warning and danger information",
+    "B": "An picture / icon showing the danger",
+    "C": "Warning text.",
+    "D": "Colored diamond shape label with the number showing DG class",
+    "correct": "D"
+  },
+  {
+    "q": "What is the primary economic consequence of oil spills in coastal regions?",
+    "A": "Increase in tourism services despite contaminated beaches and shallow-water areas.",
+    "B": "Oil spills only affect local fisheries without impacting tourism or other services.",
+    "C": "Coastal oil spills primarily benefit local economies by increasing seafood sales.",
+    "D": "Decline in tourism and related services due to contaminated beaches and shallow-water areas.",
+    "correct": "D"
+  },
+  {
+    "q": "What is the purpose of HONG KONG convention (The international convention for safe and environmentally friendly recycling on ships)",
+    "A": "After the end of the operational period, the ships will go to recycling facilities",
+    "B": "The materials from the recycling can be used",
+    "C": "Ships, when recycled at the end of their useful life, do not pose unnecessary risks to human health, safety and the environment",
+    "D": "Non of above",
+    "correct": "C"
+  },
+  {
+    "q": "Who on board can autorize garbage disposal into the sea",
+    "A": "Only the Master",
+    "B": "The bosun",
+    "C": "The OOW",
+    "D": "The authorized person as per Garbage Management Plan",
+    "correct": "D"
+  },
+  {
+    "q": "What distinguishes coastal waters from the open ocean in terms of nutrient availability and productivity?",
+    "A": "Coastal waters are less productive than the open ocean due to higher depths.",
+    "B": "Coastal waters have higher nutrient availability and overall productivity compared to the open ocean.",
+    "C": "Coastal waters have the same nutrient levels as the open ocean but vary in light availability.",
+    "D": "Nutrient levels in coastal waters are determined solely by the amount of sunlight they receive.",
+    "correct": "B"
+  },
+  {
+    "q": "What distinguishes Tier III NOx emission limits from Tier I limits in terms of technological requirements and construction date?",
+    "A": "Tier III limits do not require any advanced emission control technologies beyond those in Tier II.",
+    "B": "Tier III requires approximately 80% reduction from Tier I levels and applies to ships constructed on or after January 1, 2016 in designated Emission Control Areas.",
+    "C": "Tier III applies to all ships constructed on or after January 1, 2016, regardless of their operation area.",
+    "D": "Tier III applies to ships constructed before January 1, 2016, which have lower emission limits than Tier II.",
+    "correct": "B"
+  },
+  {
+    "q": "The dangerous cargoes as per IMDG code are classified in:",
+    "A": "groups X, Y, Z",
+    "B": "groups A, B, C, D",
+    "C": "Classes from 1 to 9",
+    "D": "As per name list",
+    "correct": "C"
+  },
+  {
+    "q": "What impact does the chemical makeup of crude oil products have on their behavior when spilled in the ocean?",
+    "A": "The chemical makeup influences the amount of energy produced by each product when burned, not their behavior in seawater.",
+    "B": "The chemical makeup of crude oil products directly affects their price and market value, not their environmental behavior in water.",
+    "C": "The chemical makeup determines how quickly the products evaporate or break down in seawater, affecting their environmental impact.",
+    "D": "The chemical makeup does not affect the behavior of crude oil products in the ocean; all products behave similarly regardless of their composition.",
+    "correct": "C"
+  },
+  {
+    "q": "What impact does grey water from ships have on marine environments?",
+    "A": "It is classified as hazardous waste by MARPOL and has significant chemical effects on seawater.",
+    "B": "It is a major source of microplastics and changes the surface tension of seawater.",
+    "C": "Grey water is primarily composed of rainwater and does not contribute to pollution.",
+    "D": "Grey water only contains clean water and does not affect marine life.",
+    "correct": "B"
+  },
+  {
+    "q": "Under which conditions is the effectiveness of skimming systems for floating pollutants maximized?",
+    "A": "Skimming systems are most effective in turbulent waters with any oil thickness.",
+    "B": "Calm water conditions with oil thickness of at least 3-5 mm.",
+    "C": "Calm water conditions regardless of oil thickness.",
+    "D": "Skimming systems can handle all types of pollutants equally regardless of environmental conditions.",
+    "correct": "B"
+  },
+  {
+    "q": "What is the key requirement for the labels and placards on packages containing harmful substances?",
+    "A": "The labels can be made from any materials as long as the information is displayed clearly.",
+    "B": "Using temporary labels for small quantities of harmful substances eliminates the need for durability in labeling.",
+    "C": "The labels must be made from robust materials and remain legible even after being submerged in seawater for at least three months.",
+    "D": "There are no specific requirements for labeling hazardous materials if they are transported in bulk containers.",
+    "correct": "C"
+  },
+  {
+    "q": "What are the primary requirements set by Annex III for the safe transport of dangerous goods at sea?",
+    "A": "Annex III only applies to ships carrying liquid hazardous materials, not to those carrying packaged dangerous goods.",
+    "B": "Proper packaging that prevents leaks and spills, appropriate marking and labeling of hazards, rules for stowage and securing, and required safety documentation.",
+    "C": "Only proper packaging is required while stowage and securing are optional based on cargo type.",
+    "D": "Dangerous goods can be transported without any specific regulations, relying solely on the discretion of the ship's captain.",
+    "correct": "B"
+  },
+  {
+    "q": "What is the main difference in plankton growth between the open ocean and coastal seas?",
+    "A": "In the open ocean, plankton grow larger and more complex because nutrients are scarce and they sink more slowly.",
+    "B": "Plankton growth is primarily controlled by temperature and the salinity of the water.",
+    "C": "Plankton in coastal waters only have simple, round shapes because larger sizes are less efficient in capturing light.",
+    "D": "In coastal seas, plankton can grow larger and more complex due to the abundance of nutrients and mixing by tides and currents.",
+    "correct": "D"
+  },
+  {
+    "q": "Why was tributyltin (TBT) eventually banned for use in antifouling paints?",
+    "A": "Antifouling paints are banned mainly because they reduced the efficiency of ships.",
+    "B": "TBT caused toxic effects on almost all marine life and accumulates in living organisms.",
+    "C": "TBT was banned due to the high costs of its use rather than environmental impacts.",
+    "D": "TBT was banned because it caused toxicity primarily to the organisms it was designed to repel.",
+    "correct": "B"
+  },
+  {
+    "q": "What factors are considered in the Carbon Intensity Indicator (CII) formula to ensure that it accurately reflects ship operational conditions?",
+    "A": "Only fuel consumption and distance traveled are considered in the CII formula.",
+    "B": "Weather conditions, port stays, and cargo-specific operations are considered in the CII formula.",
+    "C": "The CII measures carbon emissions based on the type of cargo carried by the ship.",
+    "D": "The CII solely evaluates a ship's design limitations without considering operational factors.",
+    "correct": "B"
+  },
+  {
+    "q": "What is the maximum allowable residue after unloading for modern chemical tankers with a Certificate of Fitness built after January 1, 2007?",
+    "A": "Fifty litres.",
+    "B": "There is no maximum allowable residue after unloading for modern chemical tankers.",
+    "C": "Seventy-five litres.",
+    "D": "One hundred litres.",
+    "correct": "C"
+  },
+  {
+    "q": "What kind of pollution address MARPOL Annex II:",
+    "A": "noxious liquid substances in bulk",
+    "B": "Harmful substances carried by sea in packed form",
+    "C": "Crude Oil products",
+    "D": "Harmful gases",
+    "correct": "A"
+  },
+  {
+    "q": "What is the minimum distance required for the discharge of comminuted food waste from ships operating outside special areas?",
+    "A": "Comminuted food waste can be discharged closer than 3 nautical miles as long as it is ground to a particle size less than 25 mm.",
+    "B": "3 nautical miles from the nearest land.",
+    "C": "Food waste discharge is prohibited in international waters regardless of distance from land.",
+    "D": "25 nautical miles from the nearest land.",
+    "correct": "B"
+  },
+  {
+    "q": "What distinguishes the productivity of coastal seas from that of the open ocean?",
+    "A": "Coastal seas have less sunlight compared to the open ocean, reducing their productivity.",
+    "B": "The productivity of the open ocean is higher than that of coastal seas due to deeper waters.",
+    "C": "Coastal seas receive a constant supply of nutrients from rivers and streams, making them more productive.",
+    "D": "Open ocean ecosystems are more stable than coastal ecosystems because their conditions do not vary.",
+    "correct": "C"
+  },
+  {
+    "q": "What penalties may a ship face if it violates MARPOL rules within another country's waters?",
+    "A": "A ship may only receive a warning if it violates MARPOL rules, depending on the severity of the violation.",
+    "B": "A ship may face large fines, detention in port, and potential criminal charges against the captain or crew members.",
+    "C": "MARPOL violations lead to automatic jail time for the crew, regardless of the circumstances.",
+    "D": "A ship may be exempt from penalties if it can prove the violation was unintentional and not harmful to the environment.",
+    "correct": "B"
+  },
+  {
+    "q": "What is a PSSA:",
+    "A": "A marine area that needs protection against impacts from fishing, etc. industrial activities",
+    "B": "A marine area where economically important animals and plants reside",
+    "C": "Sea area defined in accordance with the requirements of MARPOL",
+    "D": "An area that needs special protection through action by IMO because of its significance for recognized ecological or socio-economic or scientific reasons and which may be vulnerable to damage by international maritime activities.",
+    "correct": "D"
+  },
+  {
+    "q": "What distinguishes the ecological consequences of oil spills in coastal waters from those in the open ocean?",
+    "A": "Spills in coastal waters are far more dangerous due to the presence of sensitive ecosystems.",
+    "B": "Spills in coastal waters are safer because they are diluted by the surrounding water.",
+    "C": "The severity of oil spills is determined solely by the amount of oil spilled, not by the location.",
+    "D": "Spills in the open ocean are less dangerous than those in coastal waters because there is less oil.",
+    "correct": "A"
+  },
+  {
+    "q": "Which of the following best describes the substances included in the OS category?",
+    "A": "They are liquids that do not fit into the other categories and are not currently considered to pose a significant environmental or health risk.",
+    "B": "They are substances that are typically regarded as environmentally hazardous but are temporarily classified as low-risk.",
+    "C": "They are only hazardous substances that need special handling because they pose serious health risks.",
+    "D": "They are mainly toxic chemicals that are prohibited due to their potential environmental impact.",
+    "correct": "A"
+  },
+  {
+    "q": "What is a key requirement for crude oil tankers under the VOC Management Plan?",
+    "A": "Tankers are not required to designate an officer responsible for implementing the VOC Management Plan.",
+    "B": "Tankers must have written procedures for minimizing VOC emissions during loading, sea passage, and discharge.",
+    "C": "All tankers must comply with VOC regulations, not just crude oil tankers.",
+    "D": "Gas carriers are required to have a VOC Management Plan similar to crude oil tankers.",
+    "correct": "B"
+  },
+  {
+    "q": "What is the primary purpose of designating the Indonesian marine areas of Nusa Penida and Gili Matra as a Particularly Sensitive Sea Area (PSSA)?",
+    "A": "To enable the implementation of stricter protection and control measures for ecological and cultural preservation.",
+    "B": "The PSSA designation allows for increased shipping activity in the region to boost local economy and tourism.",
+    "C": "To reduce international shipping traffic in the Lombok Strait by regulating vessel passage through the area.",
+    "D": "PSSA designations are primarily made to create marine reserves for fishing and aquaculture development.",
+    "correct": "A"
+  },
+  {
+    "q": "What is the primary measure taken to ensure the safe stowage of dangerous substances on ships?",
+    "A": "Only the weight of the dangerous substances matters when determining how much a ship can carry.",
+    "B": "Stowing dangerous substances loosely to allow for easier access during the voyage.",
+    "C": "Proper stowage and securing of packages to prevent spills or breakage based on their chemical and physical characteristics.",
+    "D": "Grouping the cargo together without considering its chemical properties to save space.",
+    "correct": "C"
+  },
+  {
+    "q": "The noxious liquid substances are divided in categories:",
+    "A": "From 1 to 9",
+    "B": "X, Y, Z",
+    "C": "A, B, C, D",
+    "D": "I, II, III, IV, V",
+    "correct": "B"
+  },
+  {
+    "q": "What is the primary function of an oily bilge water holding tank?",
+    "A": "An oily bilge water holding tank allows oily water to be released directly into the sea without treatment.",
+    "B": "To collect and temporarily store oily bilge water before it is discharged, transferred, or treated.",
+    "C": "To permanently store oily bilge water for indefinite periods before disposal.",
+    "D": "An oily bilge water holding tank is used to store freshwater needed for engine cooling systems.",
+    "correct": "B"
+  },
+  {
+    "q": "What is a PSSA:",
+    "A": "A marine area that needs protection against impacts from fishing, etc. industrial activities",
+    "B": "A marine area where economically important animals and plants reside",
+    "C": "Sea area defined in accordance with the requirements of MARPOL",
+    "D": "an area that needs special protection through action by IMO because of its significance for recognized ecological or socio-economic or scientific reasons and which may be vulnerable to damage by international maritime activities.",
+    "correct": "D"
+  },
+  {
+    "q": "Which mechanism explains how human activities contribute to the intensification of the greenhouse effect?",
+    "A": "The greenhouse effect occurs only due to natural processes and is not influenced by human activities.",
+    "B": "Burning fossil fuels and agricultural practices increase the concentrations of greenhouse gases like CO₂ and methane in the atmosphere, trapping more heat.",
+    "C": "Human activities contribute to climate change primarily by decreasing the amount of natural greenhouse gases in the atmosphere.",
+    "D": "Deforestation leads to global cooling because it reduces the greenhouse gas concentrations in the atmosphere.",
+    "correct": "B"
+  },
+  {
+    "q": "What must ships maintain regarding operations involving ozone-depleting substances (ODS)?",
+    "A": "Detailed records of all operations involving ODS, including an ODS inventory and ODS Record Book.",
+    "B": "Only records of ODS inventory are required, and not the detailed operations.",
+    "C": "Ships do not need to keep records if there is no discharge of ODS to the atmosphere.",
+    "D": "Only records of inspections by Port State Control are necessary for compliance.",
+    "correct": "A"
+  },
+  {
+    "q": "What primary factor contributes to the environmental impact of acid rain on freshwater ecosystems?",
+    "A": "Only industrial activities contribute to acid rain, while transportation and shipping have minimal effects.",
+    "B": "The presence of nitrogen oxides (NOx) alone, without sulfur oxides (SOx), causes significant damage to aquatic ecosystems.",
+    "C": "Acid rain results solely from volcanic activity and has no relation to burning fossil fuels.",
+    "D": "The increased acidity in lakes and rivers caused by nitrogen oxides (NOx) and sulfur oxides (SOx).",
+    "correct": "D"
+  },
+  {
+    "q": "What is the main risk associated with the consumption of seafood harvested from areas affected by black water?",
+    "A": "The seafood may contain chemical pollutants that are only harmful if consumed raw.",
+    "B": "The seafood can contain pathogens like bacteria, viruses, and parasites that make it unsafe for consumption.",
+    "C": "The seafood may be safe for consumption if it is cooked properly, despite being harvested from polluted areas.",
+    "D": "Pathogens found in black water do not affect seafood safety if the seafood appears healthy.",
+    "correct": "B"
+  },
+  {
+    "q": "SOPEP ( Shipboard Oil Pollution Emergency Plan ) is required by:",
+    "A": "MARPOL convention",
+    "B": "MARPOL Annex I",
+    "C": "MARPOL Annex II",
+    "D": "MARPOL Annex III",
+    "correct": "B"
+  },
+  {
+    "q": "The purpose of International Convention for Ballast Water Management is:",
+    "A": "To ensure ship’s safety",
+    "B": "To prevent ballast and sediments disposal",
+    "C": "To ensure ship’s stability by taking ballast",
+    "D": "to prevent, mitigate and eliminate the risks to the environment, the health, property and resources, from the harmful hydrobionts and pathogens transported by the ship’s ballast waters.",
+    "correct": "D"
+  },
+  {
+    "q": "What is the purpose of the mandatory ship-reporting system known as REEFREP in the Great Barrier Reef and Torres Strait region?",
+    "A": "To monitor the amount of fish caught in the region and regulate fishing activities.",
+    "B": "To allow ships to navigate freely without any reporting requirements, assuming the region is easy to navigate.",
+    "C": "To enforce a speed limit for all vessels traveling through the Great Barrier Reef and Torres Strait to reduce environmental impact.",
+    "D": "To require vessels to report their movements, allowing authorities to maintain better oversight and respond quickly to risks.",
+    "correct": "D"
+  },
+  {
+    "q": "What kind of pollution address MARPOL Annex III:",
+    "A": "Sewage",
+    "B": "Crude Oil products",
+    "C": "Harmful substances carried by sea in packed form",
+    "D": "Harmful gases",
+    "correct": "C"
+  },
+  {
+    "q": "What kind of pollution address MARPOL Annex III:",
+    "A": "Harmful substances carried by sea in packed form",
+    "B": "Crude Oil products",
+    "C": "Sewage",
+    "D": "Harmful gases",
+    "correct": "A"
+  },
+  {
+    "q": "Which characteristic distinguishes a Category A ship from a Category B ship under the Polar Code?",
+    "A": "A Category A ship is designed for operation in polar waters at least in medium first-year ice, which may include old ice inclusions.",
+    "B": "A Category A ship is only required to have a Polar Water Operational Manual if it operates in the Antarctic waters.",
+    "C": "A Category A ship is designed for operation in polar waters in open water conditions without ice.",
+    "D": "A Category A ship is specifically built for warm water conditions and is not suitable for polar regions.",
+    "correct": "A"
+  },
+  {
+    "q": "What are the conditions under which untreated sewage can be discharged from a ship?",
+    "A": "Discharge of untreated sewage is permitted if the ship is more than three nautical miles from shore in any conditions.",
+    "B": "Untreated sewage can be discharged at any distance from land if the ship is in motion.",
+    "C": "The ship can discharge treated sewage only if it is equipped with a sewage treatment plant, regardless of distance from shore.",
+    "D": "The ship must be more than twelve nautical miles from shore, and the discharge must be carried out in a controlled manner while the vessel is underway.",
+    "correct": "D"
+  },
+  {
+    "q": "How do the pollution characteristics of vegetable oils compare to those of petroleum products in marine environments?",
+    "A": "Vegetable oils are more readily biodegradable than petroleum products.",
+    "B": "Vegetable oils cannot cause smothering effects on marine organisms like petroleum products do.",
+    "C": "Vegetable oils do not form solid lumps or polymerize into floating masses like petroleum products.",
+    "D": "Petroleum products are more biodegradable than vegetable oils due to their simpler chemical structure.",
+    "correct": "A"
+  },
+  {
+    "q": "What is the maximum capacity of a single cargo tank on Type 1 chemical tankers as specified by the IMO?",
+    "A": "1,500 cubic metres",
+    "B": "Type 1 chemical tankers can hold tanks at any distance from the ship's shell.",
+    "C": "1,250 cubic metres",
+    "D": "Type 1 chemical tankers have a total capacity of 10,000 cubic metres.",
+    "correct": "C"
+  },
+  {
+    "q": "Which characteristic differentiates non-persistent light oils from persistent light oils in terms of specific gravity?",
+    "A": "Non-persistent light oils are typically heavier than medium oils due to their specific gravity.",
+    "B": "Non-persistent light oils have an API gravity greater than 45, while persistent light oils have an API gravity between 35 and 45.",
+    "C": "Non-persistent light oils are always lighter than persistent light oils regardless of other properties.",
+    "D": "Non-persistent light oils can have an API gravity as low as 35, making them similar to persistent light oils.",
+    "correct": "B"
+  },
+  {
+    "q": "Under what conditions can ships discharge cargo residues that are not harmful to the marine environment while 12 nautical miles from the nearest land?",
+    "A": "Ships are allowed to discharge all types of cargo residues whenever they are offshore regardless of proximity to land.",
+    "B": "Ships operating outside special areas may discharge these residues provided they cannot be recovered and the vessel is en route.",
+    "C": "Ships operating within special areas may discharge these residues as long as the vessel is en route and at least 12 nautical miles from land.",
+    "D": "Ships may discharge any cargo residues that are not harmful to the marine environment at any time as long as they are en route.",
+    "correct": "B"
+  },
+  {
+    "q": "When spotting petroleum products floating in the sea or oil spill on board, everyone is obliged to:",
+    "A": "To inform immediately his superior or OOW",
+    "B": "After completion his job or watch to inform some officer",
+    "C": "To start general alarm",
+    "D": "No obligation",
+    "correct": "A"
+  },
+  {
+    "q": "What factor determines the appropriate material for the cargo tanks of chemical tankers?",
+    "A": "The thickness of the tank walls for safety and structural integrity.",
+    "B": "The type of cargo that the tank is intended to carry.",
+    "C": "Chemical tankers can carry any type of cargo as long as the tanks are coated.",
+    "D": "Chemical tankers are primarily made of fiberglass to prevent corrosion.",
+    "correct": "B"
+  },
+  {
+    "q": "Garbage Management Plan is required by:",
+    "A": "MARPOL Annex II",
+    "B": "MARPOL Annex V",
+    "C": "MARPOL Annex IV",
+    "D": "MARPOL Annex I",
+    "correct": "B"
+  },
+  {
+    "q": "As per International Convention for Ballast Water Management, invasive species are:",
+    "A": "Species at the top of the food chains",
+    "B": "Which, finding a new habitat begin to mass reproduce and permanently inhabit the area and dislodge the local species",
+    "C": "Organisms that can only be destroyed by chemical substances",
+    "D": "Plankton destroying organisms",
+    "correct": "B"
+  },
+  {
+    "q": "What is the primary purpose of the newly standardized format of the Garbage Record Book introduced under Annex V?",
+    "A": "To provide a less stringent discharge regime for all types of garbage on ships.",
+    "B": "The Garbage Record Book is only necessary for ships carrying liquid bulk cargoes.",
+    "C": "The Garbage Record Book serves as a tool for evaluating the efficiency of cargo operations on board ships.",
+    "D": "To ensure clearer documentation and support more effective compliance monitoring of garbage disposal on ships.",
+    "correct": "D"
+  },
+  {
+    "q": "What are the necessary requirements for packaging harmful substances intended for transport at sea under the IMDG Code?",
+    "A": "The packaging must be strong enough to withstand the stresses of loading but does not need to be clearly marked or documented.",
+    "B": "The packaging must be strong, properly secured, clearly marked, properly documented, and within permitted quantity limits.",
+    "C": "The packaging for harmful substances does not need to meet any specific guidelines as long as it is strong.",
+    "D": "Packaging for harmful substances is only required to be secure during loading and unloading, without any need for labeling or documentation.",
+    "correct": "B"
+  },
+  {
+    "q": "Which physical treatment method in Ballast Water Management Systems (BWMS) uses centrifugal force to separate organisms from water based on density?",
+    "A": "Filtration, which uses a screen or disk filter to remove larger organisms regardless of their density.",
+    "B": "Cavitation is the method that uses centrifugal force to separate organisms from water.",
+    "C": "Cyclonic Separation",
+    "D": "Reverse Osmosis, which is a method used to purify water by removing ions, molecules, and larger particles.",
+    "correct": "C"
+  },
+  {
+    "q": "What are the Energy Efficiency Design Index (EEDI) and the Ship Energy Efficiency Management Plan (SEEMP) intended to achieve in the shipping industry?",
+    "A": "They are intended to increase fuel consumption in the shipping industry as a way to boost economic performance.",
+    "B": "They are intended to reduce CO₂ emissions from international shipping by improving energy efficiency.",
+    "C": "They are measures adopted to completely eliminate all greenhouse gas emissions from shipping vessels.",
+    "D": "They were only adopted to enhance the competitive advantage of certain shipping companies.",
+    "correct": "B"
+  },
+  {
+    "q": "Which category of waste includes synthetic ropes, fishing nets, and plastic packaging that cannot be discharged into the sea under any circumstances?",
+    "A": "Category A – Plastics",
+    "B": "Category B – Food Wastes",
+    "C": "Category C – Domestic Waste",
+    "D": "All waste generated on board can be discharged at any distance from land if it is processed.",
+    "correct": "A"
+  },
+  {
+    "q": "What defines a harmful substance according to MARPOL Annex III?",
+    "A": "A harmful substance is only a toxic chemical that poses immediate danger to people.",
+    "B": "Any material that is harmful to human health regardless of its effect on the marine environment.",
+    "C": "Any material identified as a 'marine pollutant' in the International Maritime Dangerous Goods Code or that meets criteria set in the annex’s appendix.",
+    "D": "A harmful substance is any item that has the potential to be used in shipping or transport.",
+    "correct": "C"
+  },
+  {
+    "q": "If drops, leaks or spills of oils are noticed on the deck or inside hull or superstructure, everyone should:",
+    "A": "No obligations",
+    "B": "On the end of the work to inform the bosun",
+    "C": "Oblige to clean without disturbing other crew rest ",
+    "D": "Immediately notify OOW or superior and take measures to stop the leak, prevent the spread of the spill",
+    "correct": "D"
+  },
+  {
+    "q": "Which response technique is most suitable for handling volatile pollutants that naturally dissipate?",
+    "A": "Mechanical recovery",
+    "B": "Incineration is the primary method for dealing with all hazardous waste.",
+    "C": "Monitoring only",
+    "D": "Chemical treatment is the best option for all types of pollutants.",
+    "correct": "C"
+  },
+  {
+    "q": "What role do oceans play in regulating the Earth's climate?",
+    "A": "The oceans help control the global climate by moving heat around through currents and by participating in the carbon cycle.",
+    "B": "The oceans do not affect the climate and only serve as a source of food and resources.",
+    "C": "The oceans influence the global climate by solely absorbing carbon dioxide, without moving heat around.",
+    "D": "The oceans regulate the climate primarily through evaporation and precipitation processes.",
+    "correct": "A"
+  },
+  {
+    "q": "Under which conditions might total CO₂ emissions from shipping significantly increase despite improvements in individual vessel efficiency?",
+    "A": "If global trade continues to expand with more ships, larger cargo volumes, and longer routes.",
+    "B": "If ships are operated using cleaner fuels, total emissions will remain stable.",
+    "C": "Improvements in individual vessel efficiency will completely offset any increases in total emissions due to expanded shipping activities.",
+    "D": "Increased use of alternative fuels such as electric or biofuels will eliminate CO₂ emissions from shipping altogether.",
+    "correct": "A"
+  },
+  {
+    "q": "Under which circumstances can ships be exempted from compliance with MARPOL Annex VI regulations?",
+    "A": "Only ships that are smaller than a certain size are exempt from the regulations of MARPOL Annex VI.",
+    "B": "All merchant ships are exempt from compliance regardless of condition.",
+    "C": "Ships suffering damage requiring immediate action to secure safety.",
+    "D": "Ships that operate solely in domestic waters are exempt from compliance with MARPOL Annex VI regulations.",
+    "correct": "C"
+  },
+  {
+    "q": "International Air Pollution Prevention Certificate (IAPPC) is required by:",
+    "A": "MARPOL Annex II",
+    "B": "MARPOL Annex I",
+    "C": "MARPOL Annex VI",
+    "D": "MARPOL Annex V",
+    "correct": "C"
+  },
+  {
+    "q": "What design feature of modern tankers helps to prevent the oil from leaking during unexpected conditions such as collisions or severe weather?",
+    "A": "Larger cargo tanks are beneficial because they hold oil more securely, thus reducing spillage risk during emergencies.",
+    "B": "Improved navigation systems are the primary methods for preventing oil spills on tankers.",
+    "C": "Reinforced side structures provide enough protection to prevent all oil leaks, eliminating risk.",
+    "D": "Protective empty spaces around the cargo tanks act as shock absorbers to minimize leaks.",
+    "correct": "D"
+  },
+  {
+    "q": "What is the purpose of HONG KONG convention (The international convention for safe and environmentally friendly recycling on ships)",
+    "A": "After the end of the operational period, the ships will go to recycling facilities",
+    "B": "The materials from the recycling can be used",
+    "C": "Ships, when recycled at the end of their useful life, do not pose unnecessary risks to human health, safety and the environment",
+    "D": "Non of above",
+    "correct": "C"
+  },
+  {
+    "q": "What primary factors contribute to the formation of coral reefs in warm, shallow tropical waters?",
+    "A": "Corals in cold, deep waters also produce calcium carbonate and are important in reef formation.",
+    "B": "Coral reefs are formed primarily by dead coral skeletons accumulating over time without any living organisms involved.",
+    "C": "Corals are colonies of marine invertebrates that produce calcium carbonate, building the reef structures.",
+    "D": "Coral reefs are primarily formed by the deposition of sand and organic matter from marine animals like fish.",
+    "correct": "C"
+  },
+  {
+    "q": "What conclusion can be drawn about the responsibilities of parties to the International Convention on Oil Pollution Preparedness, Response and Co-operation (OPRC) in the event of a pollution incident?",
+    "A": "Parties only need to establish measures for dealing with pollution incidents within their own territories.",
+    "B": "Parties are required to establish measures for responding to pollution incidents and assist other parties in emergencies.",
+    "C": "Parties are responsible solely for reporting pollution incidents without needing to coordinate their responses with other countries.",
+    "D": "Parties to the OPRC must focus exclusively on preventing pollution rather than responding to incidents.",
+    "correct": "B"
+  },
+  {
+    "q": "Which type of microorganisms are the primary producers in the ocean that produce about half of the oxygen in our atmosphere?",
+    "A": "Bacteria that decompose organic matter",
+    "B": "Phytoplankton",
+    "C": "Zooplankton",
+    "D": "Phytoplankton are large aquatic plants that produce oxygen through photosynthesis.",
+    "correct": "B"
+  },
+  {
+    "q": "What factor is primarily responsible for the high levels of sulfur and nitrogen oxides emitted from ships?",
+    "A": "The use of synthetic fuels that produce less sulfur and nitrogen oxides than heavy fuel oils.",
+    "B": "The burning of all types of fuel contributes equally to sulfur and nitrogen oxides emissions from ships.",
+    "C": "The use of residual fuels such as heavy fuel oil (HFO) containing large amounts of sulfur.",
+    "D": "The operation of ships in coastal areas inherently leads to higher emissions of air pollutants.",
+    "correct": "C"
+  },
+  {
+    "q": "What is the significance of a valid Certificate of Fitness for a chemical tanker?",
+    "A": "It is primarily a formality that can be disregarded if the crew is trained.",
+    "B": "The certificate is only necessary for high-risk cargoes, not for all types of chemicals.",
+    "C": "It serves as a financial guarantee for the ship's operations in international waters.",
+    "D": "It ensures compliance with MARPOL standards and protects the marine environment, crew, and port infrastructure.",
+    "correct": "D"
+  },
+  {
+    "q": "What are the primary compliance strategies available for maritime vessels to reduce sulfur emissions?",
+    "A": "Using compliant fuels such as VLSFO, MGO, or ULSFO is the only way to reduce sulfur emissions in maritime operations.",
+    "B": "Exhaust gas cleaning systems (scrubbers) are ineffective and do not allow the use of higher-sulfur fuel without producing harmful emissions.",
+    "C": "Using exhaust gas cleaning systems (scrubbers) allows ships to use higher-sulfur fuel while achieving equivalent emission reductions.",
+    "D": "The installation of dual-fuel systems is the sole method for reducing sulfur emissions in maritime operations.",
+    "correct": "C"
+  },
+  {
+    "q": "International Sewage Pollution Prevention Certificate (ISPPC)is required by:",
+    "A": "MARPOL Annex II",
+    "B": "MARPOL Annex VI",
+    "C": "MARPOL Annex I",
+    "D": "MARPOL Annex IV",
+    "correct": "D"
+  },
+  {
+    "q": "What is the primary environmental concern regarding the use of chemical products on ships?",
+    "A": "All chemicals used on ships are biodegradable and pose no threat to the marine ecosystem.",
+    "B": "Chemicals used on ships are mostly safe and do not pose any significant environmental risk.",
+    "C": "Some chemicals are directly toxic to marine life and can accumulate in the food chain.",
+    "D": "The chemicals used on ships have no impact on the environment as they are contained and managed properly.",
+    "correct": "C"
+  },
+  {
+    "q": "International Convention on the Control of the ship's anti-fouling systems prohibits the use of:",
+    "A": "the harmful fouling on ships",
+    "B": "Organotin compounds",
+    "C": "Phosphonate compounds",
+    "D": "Carbon-metal compounds",
+    "correct": "B"
+  },
+  {
+    "q": "What health risks increase due to long-term exposure to fine particulate matter (PM2.5 and PM10) in urban areas with high traffic?",
+    "A": "Long-term exposure to fine particulate matter leads to improved lung capacity in healthy individuals.",
+    "B": "Increased risk of chronic respiratory diseases and cardiovascular issues.",
+    "C": "Increased risk of allergic reactions and skin diseases.",
+    "D": "Fine particulate matter does not affect people with healthy lungs.",
+    "correct": "B"
+  },
+  {
+    "q": "What are the main recording requirements for maintaining an Oil Record Book on ships subject to MARPOL Annex I?",
+    "A": "Entries must be made promptly and can be signed by any officer on board, not necessarily the Chief Engineer or Master.",
+    "B": "All entries must be made immediately, accurately, and signed by the Chief Engineer, with each page also countersigned by the Master.",
+    "C": "The Oil Record Book only needs to document operations involving hazardous waste, not oil-related practices.",
+    "D": "Oil Record Books can be updated at the end of each voyage as it is not necessary to record operations immediately.",
+    "correct": "B"
+  },
+  {
+    "q": "How does the reliance on maritime transport benefit the European economy?",
+    "A": "Maritime transport handles over 90% of the EU’s exports, highlighting its importance for the economy.",
+    "B": "The European economy relies primarily on air transport rather than maritime routes.",
+    "C": "Maritime transport is not as critical for the EU’s economy as for other regions, reflecting a lesser degree of export dependence.",
+    "D": "The reliance on maritime transport only affects shipping costs, with no significant impact on overall economic performance.",
+    "correct": "A"
+  },
+  {
+    "q": "What is defined as oil residue (sludge) in the context of MARPOL Annex I?",
+    "A": "Residues of oil products generated during normal operation of a ship, including fuel residues, lubricating oils, and separated waste fuel from purification systems.",
+    "B": "Residues of oil products generated during emergency situations on a ship, which can pollute the marine environment without treatment.",
+    "C": "Oil residue (sludge) includes substances that are associated with petroleum-based chemicals regulated under Annex II.",
+    "D": "Oil residue (sludge) refers only to the waste oil that is generated after a ship has been docked and not during its operation.",
+    "correct": "A"
+  },
+  {
+    "q": "Which condition must be met for a ship with a basic disinfecting device that is not officially approved to discharge sewage?",
+    "A": "The ship must be more than three nautical miles from the nearest land and moving at a steady speed of more than four knots.",
+    "B": "A ship can always discharge untreated sewage as long as it is moving quickly enough.",
+    "C": "The ship can discharge sewage if it is less than three nautical miles from land and moving at a steady speed of four knots or less.",
+    "D": "Ships are allowed to discharge sewage without restrictions in international waters regardless of their equipment.",
+    "correct": "A"
+  },
+  {
+    "q": "What is PSSA:",
+    "A": "A marine area that needs protection against impacts from fishing, etc. industrial activities",
+    "B": "A marine area where economically important animals and plants reside",
+    "C": "An area that needs special protection through action by IMO because of its significance for recognized ecological or socio-economic or scientific reasons and which may be vulnerable to damage by international maritime activities.",
+    "D": "Sea area defined in accordance with the requirements of MARPOL",
+    "correct": "C"
+  },
+  {
+    "q": "What are the main consequences for marine animals that become entangled in litter such as ropes and nets?",
+    "A": "They often suffocate, injure themselves, or die from starvation.",
+    "B": "Entangled animals often seek help from nearby organisms to escape the litter they are caught in.",
+    "C": "Entangled animals typically only face minor injuries that heal over time.",
+    "D": "Marine animals that become entangled in litter can always free themselves eventually and swim away.",
+    "correct": "A"
+  },
+  {
+    "q": "What is the primary regulation regarding the discharge of hazardous substances carried in packaged form during maritime transport?",
+    "A": "The discharge is allowed if the cargo is damaged but poses no immediate threat to the environment.",
+    "B": "The discharge is prohibited unless necessary to ensure the safety of the ship or to save human life at sea.",
+    "C": "The discharge of hazardous substances is allowed under any circumstances as long as it has been marked correctly.",
+    "D": "The discharge of hazardous substances is completely unrestricted unless it causes pollution.",
+    "correct": "B"
+  },
+  {
+    "q": "The amount of sulfur oxides (oxides) SOx emitted by marine internal combustion engines depends on:",
+    "A": "The eco working operation mode",
+    "B": "The lubricating oil type",
+    "C": "The Sulfur content in marine fuels",
+    "D": "Improper engine operation",
+    "correct": "C"
+  },
+  {
+    "q": "What factors are primarily responsible for the rapid increase in global temperatures, leading to extreme weather events and shifts in the climate system?",
+    "A": "Variations in solar radiation are the primary cause of increased global temperatures, independent of human activities.",
+    "B": "The increase in global temperatures is mainly due to natural geological processes without significant human influence.",
+    "C": "Global temperatures are rising as a result of seasonal changes and do not relate to industrial activities.",
+    "D": "Human industrial activities, including the burning of coal, oil, and gas, are driving the increase in global temperatures.",
+    "correct": "D"
+  },
+  {
+    "q": "What is the primary strategy used in SEEMP to minimize fuel consumption while maintaining an effective schedule for a ship?",
+    "A": "Utilizing alternative energy sources such as solar or wind power to completely eliminate fuel consumption on ships.",
+    "B": "Slow steaming is the only method to reduce fuel consumption for ships, regardless of other operational factors.",
+    "C": "Weather routing, which optimizes the ship's route based on weather conditions to improve energy efficiency.",
+    "D": "Speed optimization, which involves determining an optimized speed to reduce fuel consumption without affecting the estimated time of arrival at the next port.",
+    "correct": "D"
+  },
+  {
+    "q": "For labeling of dangerous good pack/container is used:",
+    "A": "Free form label with warning and danger information",
+    "B": "Colored diamond shape label with the number showing DG class ",
+    "C": "Warning text.",
+    "D": "An picture / icon showing the danger",
+    "correct": "B"
+  },
+  {
+    "q": "Which international convention primarily regulates pollution prevention measures for ships?",
+    "A": "MARPOL",
+    "B": "MARPAT",
+    "C": "The main international regulation for ships is the Convention on Biological Diversity.",
+    "D": "The United Nations Framework Convention on Climate Change (UNFCCC) regulates shipping practices.",
+    "correct": "A"
+  },
+  {
+    "q": "Under which conditions should a vessel notify port state authorities about the impossibility of conducting standard ballast water exchange?",
+    "A": "If the vessel's routing makes it impossible to meet the alternative exchange criteria (50nm from land, 200m depth).",
+    "B": "The vessel is not required to notify authorities if it conducts ballast water exchange as far from land as possible.",
+    "C": "If the vessel can conduct ballast water exchange within 50nm from land but chooses not to due to other concerns.",
+    "D": "Vessels are always required to conduct ballast water exchange in order to avoid penalties regardless of the circumstances.",
+    "correct": "A"
+  },
+  {
+    "q": "What is the primary consequence of microplastics being ingested by marine organisms?",
+    "A": "They enhance nutrient absorption due to their small size.",
+    "B": "They clog the digestive system and hinder nutrient absorption.",
+    "C": "They are digested normally by marine organisms without any negative effects.",
+    "D": "They provide essential nutrients to marine creatures.",
+    "correct": "B"
+  },
+  {
+    "q": "What is the main reason that chemical tankers are smaller in size compared to crude or product tankers?",
+    "A": "Chemical tankers are smaller because they are designed to carry only industrial chemicals, limiting their carrying capacity.",
+    "B": "Chemical tankers are smaller because they have to operate in shallow waters only.",
+    "C": "Chemical tankers are smaller due to environmental regulations that restrict their size in certain shipping routes.",
+    "D": "Their size is partly dictated by the nature of the cargoes and partly by the limitations of the terminals where these ships load and discharge.",
+    "correct": "D"
+  },
+  {
+    "q": "What is the role of the oil-content sensor in the Oil Discharge Monitoring and Control System (ODME) on oil tankers?",
+    "A": "Monitors the overall discharge rate of the mixture being pumped overboard.",
+    "B": "Measures how many parts per million of oil are present in the water being discharged.",
+    "C": "Tracks the temperature of the water being discharged to ensure it meets regulatory standards.",
+    "D": "Measures the total volume of the mixture being discharged rather than the oil content.",
+    "correct": "B"
+  },
+  {
+    "q": "What effect do oil spills have on seabirds and the marine food web?",
+    "A": "Oil spills lead to mass mortality of seabirds and negatively impact zooplankton populations, disrupting the marine food web.",
+    "B": "Oil spills primarily affect only the seabirds without impacting other marine organisms.",
+    "C": "Seabirds can easily recover from oil spills without significant effects on their populations or ecosystems.",
+    "D": "Oil spills increase the reproduction rates of seabirds due to decreased competition for resources.",
+    "correct": "A"
+  },
+  {
+    "q": "What is the primary purpose of a Garbage Management Plan on a ship?",
+    "A": "The plan only serves as a legal requirement with no practical application on board.",
+    "B": "To prevent marine pollution and ensure full traceability and control of every waste stream on board.",
+    "C": "To manage waste primarily by reducing the amount of garbage produced during the ship’s operation.",
+    "D": "The plan focuses mainly on recycling materials onboard as a way to improve waste management.",
+    "correct": "B"
+  },
+  {
+    "q": "Why marine internal combustion engines emit nitrogen oxides (NOx).",
+    "A": "marine heavy fuel contains nitrogen",
+    "B": "The air contains nitrogen",
+    "C": "The engine lubrication oils contains nitrogen",
+    "D": "marine disel oil contains nitrogen",
+    "correct": "B"
+  },
+  {
+    "q": "What measures can be implemented in a Particularly Sensitive Sea Area (PSSA) to protect its marine environment?",
+    "A": "traffic separation schemes, areas to be avoided, and operational requirements for ships",
+    "B": "PSSAs are exclusively focused on enhancing shipping traffic without environmental considerations",
+    "C": "only navigational rules for ships are enforced in PSSAs",
+    "D": "PSSAs are areas where fishing activities are prohibited entirely",
+    "correct": "A"
+  },
+  {
+    "q": "What is a Particularly Sensitive Sea Area (PSSA)?",
+    "A": "A region that requires special protection due to its ecological, socio-economic, or scientific importance.",
+    "B": "A region that requires minimal regulation despite its ecological importance and is unaffected by shipping.",
+    "C": "A region that is protected only from pollution but allows unrestricted shipping traffic.",
+    "D": "A region designated for fishing that restricts recreational boating activities.",
+    "correct": "A"
+  },
+  {
+    "q": "What is the primary significance of the Papahānaumokuākea Marine National Monument?",
+    "A": "It primarily functions as a commercial fishing zone with limited emphasis on conservation.",
+    "B": "It serves as a refuge for endangered species and is culturally significant for Native Hawaiians.",
+    "C": "It was created solely for the purpose of recreational activities and tourism.",
+    "D": "It is mainly valued for its vast oil and gas reserves located beneath the seabed.",
+    "correct": "B"
+  },
+  {
+    "q": "How does the rise in days of heat stress in Southern Europe impact vulnerable populations?",
+    "A": "It provides vulnerable populations more access to air conditioning to cope with the heat.",
+    "B": "Vulnerable populations are less affected by heat stress because they are accustomed to high temperatures.",
+    "C": "It increases their exposure to dangerous temperatures, raising the risk of heat-related illnesses and death.",
+    "D": "The rise in heat stress days leads to an overall increase in agricultural yields in Southern Europe.",
+    "correct": "C"
+  },
+  {
+    "q": "What is the primary issue associated with shipping despite being the most energy-efficient transport method?",
+    "A": "Shipping does not contribute to pollution as its energy efficiency reduces environmental impact.",
+    "B": "Shipping contributes to pollution through everyday discharges and emissions.",
+    "C": "Most pollution from shipping comes solely from major disasters like the Exxon Valdez.",
+    "D": "Shipping is the cleanest transport method and does not require further improvements.",
+    "correct": "B"
+  },
+  {
+    "q": "Garbage Record Book is:",
+    "A": "Ship’s log for recording the disposal at sea, incinerating or giving ashore to garbage collectors different garbage categories",
+    "B": "Books and logs out of use ",
+    "C": "Log book for recording generated on board garbage",
+    "D": "Inventory log for Garbage Room",
+    "correct": "A"
+  },
+  {
+    "q": "Which NOx Emission Control Area (ECA) was effective starting January 1, 2021?",
+    "A": "North American ECA",
+    "B": "Baltic Sea ECA",
+    "C": "NOx ECAs apply only to ships built after January 1, 2015.",
+    "D": "Sulfur Emission Control Areas (SECAs) have no compliance date restrictions for any ships.",
+    "correct": "B"
+  },
+  {
+    "q": "What is the primary environmental concern associated with the operational discharges from shipping of Hazardous and Noxious Substances (HNS)?",
+    "A": "Operational discharges of HNS are typically less harmful than oil spills due to lower frequency of occurrence.",
+    "B": "HNS operational discharges are fully biodegradable and do not present long-term environmental concerns.",
+    "C": "Their high toxicity can cause mass mortality of marine organisms in a short time or lead to long‑term accumulation of poisons in the food web.",
+    "D": "Only oil spills pose a significant environmental threat in marine ecosystems.",
+    "correct": "C"
+  },
+  {
+    "q": "List of hazard materials on board ship is required by:",
+    "A": "International Convention for Ballast Water Management",
+    "B": "MARPOL convention",
+    "C": "The Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships",
+    "D": "International Convention on the Control of the ship's anti-fouling systems",
+    "correct": "C"
+  },
+  {
+    "q": "What is a significant reason that ships contribute to marine litter despite regulations against plastic dumping?",
+    "A": "Ships are generally compliant with MARPOL regulations, which significantly reduce marine litter.",
+    "B": "Plastic waste primarily enters the ocean from coastal population activities, not ships.",
+    "C": "Improper waste management practices and crew carelessness lead to plastic entering the ocean.",
+    "D": "All marine litter comes from large shipping vessels, and smaller boats do not contribute to the problem.",
+    "correct": "C"
+  },
+  {
+    "q": "What is the primary ecological role of the Malpelo Island PSSA in relation to large marine predators?",
+    "A": "The Malpelo Island PSSA serves to promote commercial shipping routes in the eastern Pacific, increasing economic trade in the region.",
+    "B": "The Malpelo Island PSSA helps to preserve the fragile marine ecosystem that supports large marine predators like sharks and whales.",
+    "C": "The Malpelo Island PSSA is primarily established to protect the island from terrestrial predators that threaten its rare bird species.",
+    "D": "The Malpelo Island PSSA focuses on increasing the population of large marine predators through active breeding programs.",
+    "correct": "B"
+  },
+  {
+    "q": "What is the primary reason plastic accounts for more than eighty percent of all marine litter?",
+    "A": "All types of marine litter biodegrade within a few years, including plastic.",
+    "B": "Plastic breaks down quickly into smaller fragments, which are easily consumed by marine animals.",
+    "C": "Plastic does not biodegrade and can persist in the ocean for centuries.",
+    "D": "Plastic is primarily released into the ocean from industrial waste discharge.",
+    "correct": "C"
+  },
+  {
+    "q": "What is the maximum sulfur content allowed in fuel for ships operating in the North American Emission Control Area (ECA)?",
+    "A": "0.10% m/m",
+    "B": "0.01% m/m",
+    "C": "Fuel sulfur content is regulated only for cargo ships, not for passenger vessels.",
+    "D": "All ships can use any type of fuel without restrictions in the ECA.",
+    "correct": "A"
+  },
+  {
+    "q": "What is the maximum distance a coastal state can claim for its territorial sea according to UNCLOS?",
+    "A": "200 nautical miles",
+    "B": "12 nautical miles",
+    "C": "24 nautical miles",
+    "D": "12 kilometers",
+    "correct": "B"
+  },
+  {
+    "q": "When spotting petroleum products floating in the sea or oil spill on board, everyone is obliged to:",
+    "A": "To inform immediately his superior or OOW",
+    "B": "After completion his job or watch to inform some officer",
+    "C": "To start general alarm",
+    "D": "No obligation",
+    "correct": "A"
+  },
+  {
+    "q": "The noxious liquid substances are divided in categories:",
+    "A": "From 1 to 9",
+    "B": "X, Y, Z ",
+    "C": "A, B, C, D",
+    "D": "I, II, III, IV, V",
+    "correct": "B"
+  },
+  {
+    "q": "What is the primary health risk associated with prolonged exposure to hazardous and toxic substances at lower doses?",
+    "A": "Acute effects such as coma or death may occur after long-term exposure.",
+    "B": "Chronic problems such as cancer or reproductive disorders may develop.",
+    "C": "High doses of chemicals only affect adult humans, not marine life.",
+    "D": "Prolonged exposure to low doses does not result in significant health risks.",
+    "correct": "B"
+  },
+  {
+    "q": "What is the approximate amount of energy available to the next trophic level after consumption, according to the 10% rule?",
+    "A": "10% of the energy is converted into new biomass available for the next predator.",
+    "B": "Organisms use about 10% of the energy they take in for vital processes, losing 90% as heat.",
+    "C": "About 90% of the energy consumed is converted into biomass for the next trophic level.",
+    "D": "Only 5% of the energy from one trophic level is available for the next level in a food chain.",
+    "correct": "A"
+  },
+  {
+    "q": "What is the primary purpose of segregated ballast tanks (SBTs) in modern tankers?",
+    "A": "SBTs are designed to carry oily mixtures instead of ballast water to maintain ship stability.",
+    "B": "To keep ballast water separate from cargo and fuel systems, reducing the risk of oil discharge into the ocean.",
+    "C": "To allow for the mixing of ballast water with cargo during normal operations, ensuring stability.",
+    "D": "SBTs help improve the fuel efficiency of the tanker by using heavier ballast.",
+    "correct": "B"
+  },
+  {
+    "q": "Which method must alternative ballast water management approaches achieve to be approved under Regulation D-3?",
+    "A": "Equivalent or superior environmental protection to the D-2 standard",
+    "B": "D-3 alternatives do not require any approval for use",
+    "C": "Approval based on D-1 exchange methods",
+    "D": "Alternative methods can be implemented based on ship owners' discretion",
+    "correct": "A"
+  },
+  {
+    "q": "Under which conditions is the deployment of mechanical containment systems most effective for pollutant recovery?",
+    "A": "When effective equipment can be deployed and environmental conditions allow for controlled recovery operations.",
+    "B": "When pollutants are already found concentrated in sensitive areas of the environment.",
+    "C": "Mechanical containment systems are effective at all times, regardless of environmental conditions or equipment availability.",
+    "D": "Mechanical containment systems are primarily used for removing solid waste from landfills and do not apply to liquid pollutants.",
+    "correct": "A"
+  },
+  {
+    "q": "What kind of pollution address MARPOL Annex III:",
+    "A": "Harmful substances carried by sea in packed form",
+    "B": "Crude Oil products",
+    "C": "Sewage",
+    "D": "Harmful gases",
+    "correct": "A"
+  },
+  {
+    "q": "What distinguishes Type 2 ships from Type 3 ships in terms of environmental risk management?",
+    "A": "Type 2 ships are designed for substances that require significant preventive measures, whereas Type 3 ships are intended for products that pose a lower environmental risk.",
+    "B": "Type 2 ships have no limits on tank size, unlike Type 3 ships which have strict tank size requirements.",
+    "C": "Type 3 ships must have tanks positioned at least six metres above the double bottom and seven hundred and sixty millimetres from the side shell, similar to Type 2 ships.",
+    "D": "Type 2 ships are used exclusively for hazardous cargoes without any restrictions on tank volume.",
+    "correct": "A"
+  },
+  {
+    "q": "What is the primary purpose of slop tanks in tanker operations?",
+    "A": "To prevent oil from leaking into the ocean while also allowing for the mixing of oil and water without issues.",
+    "B": "To contain and control oily residues, preventing them from entering the ocean and ensuring compliance with environmental regulations.",
+    "C": "Slop tanks are primarily used for storing clean, unused oil before it is pumped out to sea.",
+    "D": "Slop tanks are meant to provide additional storage for fuel oil used by the ship.",
+    "correct": "B"
+  },
+  {
+    "q": "What are the minimum safety conditions required for discharging Category Z substances at sea?",
+    "A": "The ship must be making way at more than seven knots, the discharge must be below the waterline, the distance from land must exceed twelve miles, and the water must be deeper than twenty-five metres.",
+    "B": "Category Z substances can be discharged at sea without any specific safety conditions as they pose minimal risk.",
+    "C": "The discharge must be above the waterline and at any speed over five knots, regardless of the water depth.",
+    "D": "All Category Z substances can be discharged without concern for distance from land or water depth as long as the ship is moving.",
+    "correct": "A"
+  },
+  {
+    "q": "What distinguishes nitrogen oxide regulations for marine diesel engines constructed after January 1, 2000, from those installed on ships constructed between 1990-1999?",
+    "A": "Regulations only apply to engines that are installed on ships that have been built after December 31, 1999, regardless of power output.",
+    "B": "All marine diesel engines installed on ships between 1990-1999 are exempt from NOx regulations.",
+    "C": "Nitrogen oxide emissions from marine diesel engines are regulated due to their contribution to greenhouse gas emissions.",
+    "D": "Regulations apply to marine diesel engines with power output >130 kW installed on ships constructed on or after January 1, 2000.",
+    "correct": "D"
+  },
+  {
+    "q": "International Air Pollution Prevention Certificate (IAPPC) is required by:",
+    "A": "MARPOL Annex II",
+    "B": "MARPOL Annex I",
+    "C": "MARPOL Annex V",
+    "D": "MARPOL Annex VI",
+    "correct": "D"
+  },
+  {
+    "q": "What is the primary consequence of rising global temperatures on weather patterns?",
+    "A": "It results in a decrease in global weather phenomena due to increased stability in the atmosphere.",
+    "B": "It leads to more frequent and intense extreme weather events like heatwaves, droughts, and storms.",
+    "C": "Higher global temperatures mean colder weather conditions during winter months.",
+    "D": "Global warming eliminates the occurrence of natural disasters like hurricanes and floods.",
+    "correct": "B"
+  },
+  {
+    "q": "SOPEP room stores:",
+    "A": "Materials for cleaning and hygiene",
+    "B": "Materials for labeling dangerous goods",
+    "C": "Materials for cleaning and collecting spilled oil products",
+    "D": "Spare parts and materials for sewage plant",
+    "correct": "C"
+  },
+  {
+    "q": "What measures are implemented in the Florida Keys PSSA to protect coral reefs and other sensitive marine habitats from ship traffic?",
+    "A": "Reducing fishing activities is the only method used to safeguard marine habitats in the Florida Keys.",
+    "B": "Regulating ship traffic and establishing no-anchoring zones.",
+    "C": "The areas to be avoided in the PSSA do not impact fish and bird feeding grounds.",
+    "D": "Encouraging mariners to navigate through the area without any restrictions.",
+    "correct": "B"
+  },
+  {
+    "q": "What defines Category Y substances in terms of environmental risk?",
+    "A": "Category Y substances pose a minimal risk and can be safely discharged without restrictions if shore facilities are available.",
+    "B": "Category Y substances can be freely released into the environment as they are non-toxic industrial chemicals.",
+    "C": "Category Y substances are completely safe to discharge under any conditions, as they are lower in toxicity than Category X substances.",
+    "D": "Category Y substances pose a moderate risk and are harmful but not as extreme as Category X, with controlled discharge allowed under specific conditions.",
+    "correct": "D"
+  },
+  {
+    "q": "Why marine internal combustion engines emit nitrogen oxides (NOx).",
+    "A": "The air contains nitrogen",
+    "B": "Marine heavy fuel contains nitrogen",
+    "C": "The engine lubrication oils contains nitrogen",
+    "D": "Marine diesel oil contains nitrogen",
+    "correct": "A"
+  },
+  {
+    "q": "What materials are explicitly prohibited from incineration on board ships under MARPOL Annex VI?",
+    "A": "Incineration of sewage and sludge oil that is generated onboard is prohibited under MARPOL Annex VI.",
+    "B": "MARPOL Annex I, II and III cargo residues, polychlorinated biphenyls (PCBs), and refined petroleum products are allowed to be incinerated, but only in specific conditions.",
+    "C": "MARPOL Annex I, II and III cargo residues, polychlorinated biphenyls (PCBs), garbage containing heavy metals, refined petroleum products containing halogen compounds, sewage and sludge oil not generated onboard, and exhaust gas cleaning system residues.",
+    "D": "Many types of plastic wastes are allowed for incineration on board ships as a means of waste management.",
+    "correct": "C"
+  },
+  {
+    "q": "What must shipboard incinerators comply with to ensure proper incineration of waste materials?",
+    "A": "PVC-containing waste can be burned in any shipboard incinerator without special approval if it is not released into the marine environment.",
+    "B": "All shipboard incinerators manufactured before January 1, 2000, are exempt from type approval and design standards.",
+    "C": "Shipboard incinerators must comply with the 2014 Standard Specification for Shipboard Incinerators and must be type-approved.",
+    "D": "Shipboard incinerators generate energy and can incinerate any type of waste without specific design criteria.",
+    "correct": "C"
+  },
+  {
+    "q": "15 PPM means:",
+    "A": "15 hrs afternoon (past PM)",
+    "B": "15 percents",
+    "C": "15 parts per thousand ",
+    "D": "15 parts per million",
+    "correct": "D"
+  },
+  {
+    "q": "What is the primary purpose of the Certificate of Fitness for ships carrying hazardous substances?",
+    "A": "It identifies the ship’s IMO type and lists the approved cargoes, limitations on tank volumes, equipment requirements, and safety measures.",
+    "B": "It primarily serves to list all possible cargoes any ship can carry without restrictions.",
+    "C": "It is only necessary for ships carrying liquid cargoes and does not apply to bulk solid substances.",
+    "D": "It establishes guidelines for the construction and design of ships, ensuring they meet international shipping standards.",
+    "correct": "A"
+  },
+  {
+    "q": "What must be done to cargo tanks before taking extra ballast on a ship to prevent the ballast from being classified as dirty?",
+    "A": "Ballast can be taken into any cargo tanks without prior washing as long as it is treated onshore afterward.",
+    "B": "The tanks need to be washed with water after being crude-oil-washed to avoid dirty ballast classification.",
+    "C": "The tanks must be crude-oil-washed before taking in ballast.",
+    "D": "Taking ballast into cargo tanks that have only been water-washed is acceptable as long as they were previously crude-oil-washed.",
+    "correct": "C"
+  },
+  {
+    "q": "What is the purpose of HONG KONG convention (The international convention for safe and environmentally friendly recycling on ships)",
+    "A": "After the end of the operational period, the ships will go to recycling facilities",
+    "B": "The materials from the recycling can be used",
+    "C": "Ships, when recycled at the end of their useful life, do not pose unnecessary risks to human health, safety and the environment",
+    "D": "Non of above",
+    "correct": "C"
+  },
+  {
+    "q": "Which of the following consequences results from the use of anti-fouling coatings on vessels?",
+    "A": "Increase in operational costs due to the maintenance of fouled ship hulls.",
+    "B": "Anti-fouling coatings prevent all types of marine growth completely.",
+    "C": "Reduction in fuel consumption due to lower drag caused by fouling.",
+    "D": "The application of anti-fouling coatings leads to an increase in engine performance without downsides.",
+    "correct": "C"
+  },
+  {
+    "q": "What is the primary consequence of increasing carbon dioxide concentrations in the atmosphere?",
+    "A": "The increase in carbon dioxide concentrations only affects marine ecosystems, not land environments.",
+    "B": "It stabilizes the climate, reducing extreme weather events.",
+    "C": "Higher carbon dioxide concentrations lead to more oxygen in the atmosphere, benefiting plant growth.",
+    "D": "It strengthens the greenhouse effect, raising global temperatures and disrupting weather patterns.",
+    "correct": "D"
+  },
+  {
+    "q": "What kind of pollution address MARPOL annex VI",
+    "A": "Of the sea with plastics",
+    "B": "Of the sea with gray and brown water / sewage",
+    "C": "Of the sea with organic oils",
+    "D": "Of the air with ship emitted gases",
+    "correct": "D"
+  },
+  {
+    "q": "Which components are required to be included in the Monitoring Plan for ships monitoring CO₂ emissions?",
+    "A": "The Monitoring Plan only needs to include the total emissions for the year and no further details.",
+    "B": "Basic information about the company and ship, a description of the MRV management system, written monitoring procedures, data flow and control activities, responsibilities, quality assurance measures, IT systems used, and data gap procedures.",
+    "C": "The Monitoring Plan must include details about the ship's previous emissions reports and financial records.",
+    "D": "The Monitoring Plan is optional and only needs to be submitted if the ship has been operated for more than five years.",
+    "correct": "B"
+  },
+  {
+    "q": "What role does phytoplankton play in the global carbon cycle?",
+    "A": "Phytoplankton is crucial for nearly half of the planet's global primary production, contributing significantly to oxygen levels and carbon cycling.",
+    "B": "Phytoplankton is primarily responsible for most of Earth's carbon sequestering through sedimentation.",
+    "C": "Phytoplankton does not significantly contribute to oxygen production in the atmosphere.",
+    "D": "Phytoplankton is primarily involved in nitrogen fixation, which is the main driver of primary production in marine environments.",
+    "correct": "A"
+  },
+  {
+    "q": " Garbage Record Book is required by:",
+    "A": "SOLAS convention",
+    "B": "MARPOL Annex IV",
+    "C": "MARPOL Annex V",
+    "D": "MARPOL Annex III",
+    "correct": "C"
+  },
+  {
+    "q": "International Sewage Pollution Prevention Certificate (ISPPC)is required by:",
+    "A": "MARPOL Annex II",
+    "B": "MARPOL Annex VI",
+    "C": "MARPOL Annex I",
+    "D": "MARPOL Annex IV",
+    "correct": "D"
+  },
+  {
+    "q": "How does the melting of sea ice in the Arctic affect global weather patterns?",
+    "A": "It influences large-scale atmospheric circulation patterns, leading to stronger heatwaves, cold spells, and increased flooding across the Northern Hemisphere.",
+    "B": "It causes more ice to form in the Arctic, which helps stabilize global temperatures.",
+    "C": "It increases the frequency of volcanic eruptions in the Northern Hemisphere.",
+    "D": "It solely causes the Arctic region to experience warmer temperatures without impacting other areas.",
+    "correct": "A"
+  },
+  {
+    "q": "Which component of the Shipboard Oil Pollution Emergency Plan (SOPEP) outlines the specific duties of each crew member during an oil spill?",
+    "A": "The roles of the crew members are mainly determined by the ship's Master.",
+    "B": "The duties of each crew member in the event of an oil spill.",
+    "C": "The SOPEP contains guidelines on how to navigate through polluted waters to avoid oil spills.",
+    "D": "The duties of crew members are not detailed in the SOPEP and are instead left to individual interpretation.",
+    "correct": "B"
+  },
+  {
+    "q": "What kind of pollution address MARPOL Annex II:",
+    "A": "Harmful substances carried by sea in packed form",
+    "B": "noxious liquid substances in bulk",
+    "C": "Crude Oil products",
+    "D": "Harmful gases",
+    "correct": "B"
+  },
+  {
+    "q": "What role do phytoplankton play in marine ecosystems?",
+    "A": "They occupy the highest levels of the oceanic food web and are primarily responsible for supporting large predators.",
+    "B": "They produce about half of the oxygen on our planet and form the base of the oceanic food web.",
+    "C": "Phytoplankton are large animals that feed on zooplankton and are not significantly involved in oxygen production.",
+    "D": "Phytoplankton are mainly responsible for breaking down organic matter in the ocean.",
+    "correct": "B"
+  },
+  {
+    "q": "What factors have contributed to the decline in the frequency of tanker spills greater than 7 tonnes since the 1970s?",
+    "A": "Safer ship designs, stricter operational standards, and improved crew training have all contributed to the decline in tanker spills.",
+    "B": "The decline in tanker spills is solely due to more advanced technology in oil recovery methods rather than improvements in tanker design and crew training.",
+    "C": "While safer ship designs have helped, stricter regulations have actually led to an increase in the frequency of spills in recent years.",
+    "D": "Increased global shipping traffic has caused a rise in tanker spills as older ships are kept in service longer.",
+    "correct": "A"
+  },
+  {
+    "q": "Garbage Record Book is:",
+    "A": "Ship’s log for recording the disposal at sea, incinerating or giving ashore to garbage collectors different garbage categories",
+    "B": "Books and logs out of use ",
+    "C": "Log book for recording generated on board garbage",
+    "D": "Inventory log for Garbage Room",
+    "correct": "A"
+  },
+  {
+    "q": "Which management strategy is employed in the Baltic Sea to balance maritime traffic and protect sensitive ecosystems?",
+    "A": "The PSSA framework regulates fishing activities while neglecting maritime traffic management.",
+    "B": "The Baltic Sea is managed primarily through restrictions on commercial fishing activities.",
+    "C": "The PSSA framework introduces structured routing measures for ships and designates areas to be avoided.",
+    "D": "Maritime traffic does not affect the ecosystems in the Baltic Sea due to its unique ecological conditions.",
+    "correct": "C"
+  },
+  {
+    "q": "Which technology on ships helps prevent the release of contaminated liquids into the sea?",
+    "A": "Chemicals are handled in a way that allows them to be safely released into the sea without pollution.",
+    "B": "Oil-water separation systems",
+    "C": "Ships do not need any systems to handle waste if they use low-sulfur fuels.",
+    "D": "Ships are required to use only renewable energy sources to operate.",
+    "correct": "B"
+  },
+  {
+    "q": "How does the 10% rule explain the energy transfer efficiency between trophic levels in marine ecosystems?",
+    "A": "Approximately 50% of the energy consumed is converted into new biomass available for the next predator.",
+    "B": "Predators, such as tuna, derive their energy primarily from inorganic sources rather than from other organisms.",
+    "C": "Energy transfer is efficient, with almost all consumed energy reaching the next trophic level.",
+    "D": "Only about 10% of the energy consumed is converted into new biomass available for the next predator.",
+    "correct": "D"
+  },
+  {
+    "q": "What distinguishes the Energy Efficiency Design Index (EEDI) from other performance metrics in shipping?",
+    "A": "The EEDI applies to both new and existing ships based on their operational performance.",
+    "B": "The EEDI evaluates a ship's carbon intensity based on fixed design parameters such as engine power, fuel consumption, and cargo capacity.",
+    "C": "The EEDI measures the total emissions of a ship during its entire operational life, not just design parameters.",
+    "D": "The EEDI was introduced to improve fuel efficiency by encouraging the use of alternative energy sources for ships.",
+    "correct": "B"
+  },
+  {
+    "q": "What is PSSA:",
+    "A": "A marine area that needs protection against impacts from fishing, etc. industrial activities",
+    "B": "A marine area where economically important animals and plants reside",
+    "C": "an area that needs special protection through action by IMO because of its significance for recognized ecological or socio-economic or scientific reasons and which may be vulnerable to damage by international maritime activities.",
+    "D": "Sea area defined in accordance with the requirements of MARPOL",
+    "correct": "C"
+  },
+  {
+    "q": "Oil Record Book is required by:",
+    "A": "MARPOL convention",
+    "B": "MARPOL Annex I",
+    "C": "MARPOL Annex IV",
+    "D": "MARPOL Annex V",
+    "correct": "B"
+  },
+  {
+    "q": "What can be inferred about the trends in oil spills over the decades?",
+    "A": "While the frequency of oil spills has declined, the total volume released has increased since the 1970s, indicating worsening operational standards.",
+    "B": "The improvement in operational standards has completely eliminated all oil spills in recent years.",
+    "C": "The total volume of oil released into the marine environment has significantly declined, reflecting safer ship designs and stricter regulations.",
+    "D": "Oil spills are primarily caused by natural disasters rather than human activity and regulation.",
+    "correct": "C"
+  },
+  {
+    "q": "What procedural requirements must be met for the discharge of wash water from a tanker carrying Category Y substances?",
+    "A": "The tank can be discharged at any speed, provided it is more than twelve nautical miles from shore, without restrictions on the water depth.",
+    "B": "The vessel must be making at least seven knots, and the discharge must take place below the waterline, more than twelve nautical miles from land, and in water deeper than twenty-five metres.",
+    "C": "All wash water from Category Y substances can be discharged directly at sea without any specific conditions as long as the tank is empty.",
+    "D": "Category Y substances can be treated like solid waste, requiring no specific procedures before disposal at sea.",
+    "correct": "B"
+  },
+  {
+    "q": "Which regulatory requirement must ships of 400 gross tons or more have in terms of sewage management?",
+    "A": "Ships carrying less than fifteen persons are exempt from sewage management regulations.",
+    "B": "Ships must be equipped with either a sewage holding tank of adequate capacity or an approved sewage treatment plant (STP).",
+    "C": "All ships, regardless of size or passenger capacity, can discharge untreated sewage into the sea at any time.",
+    "D": "All vessels are required to treat their sewage before discharging it, regardless of their size or passenger count.",
+    "correct": "B"
+  },
+  {
+    "q": "What is a primary method by which invasive aquatic species are transported into new marine ecosystems?",
+    "A": "The intentional release of species for aquaculture.",
+    "B": "All marine species introduced to new environments are harmless.",
+    "C": "Shipping through the use of ballast water.",
+    "D": "Increased coastal fishing activities.",
+    "correct": "C"
+  },
+  {
+    "q": "Which types of ships are exempt from the regulations of the Convention regarding ballast water management?",
+    "A": "Any ship that has a sealed ballast tank is exempt from all regulations of the Convention.",
+    "B": "All ships that carry ballast water are regulated under the Convention, except for those that cannot discharge ballast.",
+    "C": "Military and naval auxiliary vessels, as well as government ships used for non-commercial purposes.",
+    "D": "All ships flying the flag of a ratifying country are fully regulated under the Convention regardless of their ballast water capabilities.",
+    "correct": "C"
+  },
+  {
+    "q": "What is the maximum amount of oily mixture that can be legally discharged from a tanker carrying 45,000 m³ of crude oil under MARPOL regulations?",
+    "A": "1.0 м³ (1,000 литра)",
+    "B": "1.5 м³ (1,500 литра)",
+    "C": "The maximum amount of oily mixture that can be discharged is based only on the tanker size and not the cargo volume.",
+    "D": "1.0% of the total cargo carried",
+    "correct": "B"
+  },
+  {
+    "q": "The International Oil Polution Prevention Certificate (IOPPC) is required by:",
+    "A": "MARPOL Annex II",
+    "B": "The Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships ",
+    "C": "International Convention on the Control of the ship's anti-fouling systems",
+    "D": "MARPOL Annex I",
+    "correct": "D"
+  },
+  {
+    "q": "Which consequence of oil spills is most significantly harmful to marine ecosystems?",
+    "A": "Oil spills degrade the quality of the ocean water but do not impact marine food chains significantly.",
+    "B": "Oil spills primarily affect the surface layer of water, leaving deeper ecosystems largely unaffected.",
+    "C": "Oil forms a thick film on the water's surface, blocking oxygen exchange and disrupting biochemical processes.",
+    "D": "Oil only affects larger marine animals and has minimal impact on smaller organisms like plankton.",
+    "correct": "C"
+  },
+  {
+    "q": "Which measure has been implemented in the Canary Islands PSSA to enhance traffic management for vessels over 500 GT?",
+    "A": "All vessels entering the PSSA must use a designated pilot service.",
+    "B": "The introduction of speed limits on all vessels within the PSSA.",
+    "C": "The establishment of traffic-separation schemes around key islands.",
+    "D": "Vessels over 500 GT are restricted from entering the PSSA altogether.",
+    "correct": "C"
+  },
+  {
+    "q": "Which Special Area under Annex I is characterized by its extremely fragile ecosystem and slow recovery from pollution?",
+    "A": "North Sea, which is known for its dense shipping activity.",
+    "B": "Antarctica",
+    "C": "Baltic Sea",
+    "D": "Mediterranean Sea, known for its heavy ship traffic, is the most fragile ecosystem.",
+    "correct": "B"
+  },
+  {
+    "q": "What are the requirements for discharging residues from Category Y substances while a ship is underway?",
+    "A": "Residues can be discharged while the ship is stopped, regardless of the water depth or distance from land.",
+    "B": "Residues of Category Y substances can be discharged at any speed, as long as the ship complies with local marine regulations.",
+    "C": "Residues may only be discharged while the ship is underway at a minimum of seven knots, below the waterline, at least twelve miles from land, and in water deeper than twenty-five metres.",
+    "D": "Residues may be discharged at a minimum speed of ten knots, but only in water deeper than twenty-five metres and more than fifteen miles from land.",
+    "correct": "C"
+  },
+  {
+    "q": "What are the main consequences of the increase in greenhouse gases due to human activities?",
+    "A": "Increased global temperatures, disrupted ecosystems, and more frequent extreme weather events.",
+    "B": "Increased global temperatures followed by a return to normal climate patterns due to natural cycles.",
+    "C": "The natural cycles of Earth's climate are currently responsible for the rapid changes observed in climate rather than human activities.",
+    "D": "Rising global temperatures are primarily due to solar radiation fluctuations, rather than human activities.",
+    "correct": "A"
+  },
+  {
+    "q": "The International Oil Pollution Prevention Certificate (IOPPC) is required by:",
+    "A": "MARPOL Annex II",
+    "B": "The Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships ",
+    "C": "International Convention on the Control of the ship's anti-fouling systems",
+    "D": "MARPOL Annex I",
+    "correct": "D"
+  },
+  {
+    "q": "What is the main environmental concern associated with the discharge of untreated grey water?",
+    "A": "It can trigger excessive algal growth and deplete oxygen levels in aquatic environments.",
+    "B": "It can only affect the water quality in coastal areas where it is discharged.",
+    "C": "It is harmless since grey water is less contaminated than black water.",
+    "D": "It can lead to the accumulation of heavy metals in marine ecosystems.",
+    "correct": "A"
+  },
+  {
+    "q": "How does the dilution exchange method ensure that ballast tanks remain full during the operation?",
+    "A": "Ballast tanks are filled only by constantly pumping in ocean water without any displacement of original water.",
+    "B": "By filling the tanks from the top while displacing water from the bottom, creating turbulent mixing.",
+    "C": "By emphasizing flow from the bottom without engaging in mixing processes.",
+    "D": "The dilution exchange method solely relies on the downward flow of water to maintain tank fullness.",
+    "correct": "B"
+  },
+  {
+    "q": "What measures are mandated by Annex I to prevent oil spills from tankers?",
+    "A": "Only operational rules regarding how ships bunker fuel, transfer cargo, and dispose of oily residues.",
+    "B": "Mandatory double-hull construction for new tankers, reinforced cargo tanks, and pressure-control systems that help prevent leaks during a grounding or collision.",
+    "C": "Tankers are required to use environmentally friendly fuel that eliminates the risk of pollution.",
+    "D": "Annex I only focuses on responding to oil spills after they have occurred, not on preventing them beforehand.",
+    "correct": "B"
+  },
+  {
+    "q": "What are the regulations regarding the discharge of bulk chemical residues from ships near coastal areas?",
+    "A": "There are no restrictions on discharging residues within twenty miles from the coast.",
+    "B": "Discharging residues closer than twelve miles from the coast is absolutely prohibited.",
+    "C": "Discharging residues is allowed as long as it is done during specific weather conditions.",
+    "D": "Cargo residues can be discharged into open waters without any distance restrictions.",
+    "correct": "B"
+  },
+  {
+    "q": "15 PPM means:",
+    "A": "15 hrs afternoon (past PM)",
+    "B": "15 percents",
+    "C": "15 parts per thousand ",
+    "D": "15 parts per million",
+    "correct": "D"
+  },
+  {
+    "q": "What must be done with used cooking oils and fats generated on board a ship?",
+    "A": "Used cooking oils can be mixed with domestic waste for disposal.",
+    "B": "They may be discharged into the sea if they are treated.",
+    "C": "They must be collected and delivered to port reception facilities.",
+    "D": "They can be repurposed for biodiesel production without any treatment.",
+    "correct": "C"
+  },
+  {
+    "q": "Which conditions enhance the effectiveness of chemical dispersants for oil spills?",
+    "A": "Chemical dispersants only work in shallow waters, making them ineffective in deeper environments.",
+    "B": "Wave height greater than 1 meter and water depth less than 10 meters enhance dispersant effectiveness.",
+    "C": "Wave height greater than 1 meter, water depth greater than 10 meters, and temperature above 5°C.",
+    "D": "Chemical dispersants are equally effective regardless of environmental conditions such as temperature and depth.",
+    "correct": "C"
+  },
+  {
+    "q": "Which method must receive approval from the IMO's Marine Environment Protection Committee to ensure equivalent environmental protection as the D-2 standard?",
+    "A": "D-3 alternative ballast water management methods",
+    "B": "D-2 treatment methods",
+    "C": "Reception facilities provide no environmental protection when discharging ballast water.",
+    "D": "Ballast water exchange at sea has been proven effective for all ships.",
+    "correct": "A"
+  },
+  {
+    "q": "List of hazard materials on board ship is required by:",
+    "A": "International Convention for Ballast Water Management",
+    "B": "MARPOL convention",
+    "C": "The Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships",
+    "D": "International Convention on the Control of the ship's anti-fouling systems",
+    "correct": "C"
+  },
+  {
+    "q": "What must ships without a sewage treatment plant (STP) rely on to manage their wastewater according to MARPOL requirements?",
+    "A": "Only use onboard incineration to manage sewage",
+    "B": "Holding tank to comply with MARPOL requirements",
+    "C": "Sewage treatment systems to comply with MARPOL requirements",
+    "D": "Ships without an STP are allowed to discharge sewage directly into the ocean",
+    "correct": "B"
+  },
+  {
+    "q": "Oil Record Book is required for:",
+    "A": "All tankers bigger than 100 tons and all other ships bigger than 300 tons",
+    "B": "All ships",
+    "C": "All tankers bigger than 150 tons and all other ships bigger than 400 tons",
+    "D": "All tankers",
+    "correct": "C"
+  },
+  {
+    "q": "15 PPM means:",
+    "A": "15 hrs afternoon (past PM)",
+    "B": "15 percents",
+    "C": "15 parts per thousand ",
+    "D": "15 parts per million",
+    "correct": "D"
+  },
+  {
+    "q": "What role do bacteria and archaea play in nutrient recycling in ocean ecosystems?",
+    "A": "They primarily produce phytoplankton that absorb nutrients from the ocean water.",
+    "B": "They are responsible for the absorption of sunlight and the primary production of energy in marine environments.",
+    "C": "They consume all nutrients in the ocean, which leads to a rapid depletion of resources.",
+    "D": "They break down waste products and dead organic matter, releasing nutrients back into the water.",
+    "correct": "D"
+  },
+  {
+    "q": "Which factor most significantly influences the likelihood of increased frequency of extreme weather events in the context of greenhouse gas emissions?",
+    "A": "Countries that invest heavily in fossil fuel production typically experience fewer extreme weather events.",
+    "B": "Achieving net-zero emissions by 2030 will eliminate the risk of extreme weather events altogether.",
+    "C": "The increase in global temperatures has no relation to the frequency of extreme weather events.",
+    "D": "The lack of significant progress in reducing global emissions leads to an increased risk of extreme weather events.",
+    "correct": "D"
+  },
+  {
+    "q": "Which convention specifically addresses the management of ships' ballast water to prevent the spread of harmful aquatic organisms?",
+    "A": "The International Convention for the Control and Management of Ships' Ballast Water and Sediments (BWM Convention).",
+    "B": "The Hong Kong International Convention is responsible for managing ballast water and preventing aquatic organism spread.",
+    "C": "The Convention on the Prevention of Marine Pollution by Dumping of Wastes and Other Matter (London Convention) regulates waste disposal at sea but not ballast water management.",
+    "D": "The International Convention on Oil Pollution Preparedness, Response and Co-operation (OPRC) deals with marine oil pollution incidents but does not focus on ballast water.",
+    "correct": "A"
+  },
+  {
+    "q": "Which annex of MARPOL specifically deals with the control of pollution from noxious liquid substances carried in bulk?",
+    "A": "Annex I",
+    "B": "Annex II",
+    "C": "Annex V",
+    "D": "MARPOL does not cover oil pollution.",
+    "correct": "B"
+  },
+  {
+    "q": "How does the use of both physical and chemical treatment methods in Ballast Water Management Systems (BWMS) enhance the effectiveness of eliminating aquatic organisms?",
+    "A": "Physical treatment methods are ineffective in Ballast Water Management Systems because they primarily address chemical pollutants rather than organisms.",
+    "B": "Using only chemical treatment methods is sufficient for achieving optimal organism elimination in all conditions, as they target small organisms effectively.",
+    "C": "Biological treatment methods alone are sufficient for managing ballast water as they can remove larger organisms effectively without additional methods.",
+    "D": "The combination of physical treatment methods like filtration and chemical methods such as electrolysis increases the probability of removing a wider range of organism sizes and types, ensuring D-2 performance.",
+    "correct": "D"
+  },
+  {
+    "q": "Which annex of the MARPOL Convention specifically addresses oil pollution from ships?",
+    "A": "Annex I addresses pollution from sewage and garbage",
+    "B": "Annex II",
+    "C": "Annex I",
+    "D": "Annex V",
+    "correct": "C"
+  },
+  {
+    "q": "The amount of sulfur oxides (oxides) SOx emitted by marine internal combustion engines depends on:",
+    "A": "The Sulfur content in marine fuels",
+    "B": "The lubricating oil type",
+    "C": "The eco working operation mode",
+    "D": "Improper engine operation",
+    "correct": "A"
+  },
+  {
+    "q": "The purpose of International Convention for Ballast Water Management is:",
+    "A": "To ensure ship’s safety",
+    "B": "To prevent ballast and sediments disposal",
+    "C": "To ensure ship’s stability by taking ballast",
+    "D": "to prevent, mitigate and eliminate the risks to the environment, the health, property and resources, from the harmful hydrobionts and pathogens transported by the ship’s ballast waters.",
+    "correct": "D"
+  },
+  {
+    "q": "What is one operational requirement under MARPOL Annex I that helps prevent oil pollution from ships?",
+    "A": "Periodic reviews of environmental policies to assess compliance with MARPOL standards.",
+    "B": "Implementing a blanket ban on oil handling operations on board ships.",
+    "C": "Regular crew training to ensure familiarity with MARPOL standards and safety procedures.",
+    "D": "Crew members are only required to understand the theoretical aspects of MARPOL and do not need practical training.",
+    "correct": "C"
+  },
+  {
+    "q": "How does the HNS Convention ensure that victims of hazardous and noxious substances (HNS) incidents receive compensation?",
+    "A": "By establishing the principle that the 'polluter pays', requiring shipping and HNS industries to provide compensation for loss or damage.",
+    "B": "The HNS Convention allows victims to sue government agencies for compensation instead of industries responsible for HNS incidents.",
+    "C": "By promoting voluntary contributions from industries to support victims of HNS incidents without liability.",
+    "D": "The HNS Convention mandates that only government-funded programs can provide compensation in case of HNS incidents.",
+    "correct": "A"
+  },
+  {
+    "q": "What distances and volume limits are required for Type 1 chemical tankers to minimize spill risks?",
+    "A": "No single tank may hold more than 1,250 cubic metres and must be positioned at least 11.5 metres inboard from the side shell.",
+    "B": "No single tank may hold more than 3,000 cubic metres and must be positioned at least 6 metres from the double bottom.",
+    "C": "Type 1 chemical tankers have no specific distance requirements for tank positioning from the ship's shell.",
+    "D": "Type 1 chemical tankers can hold unlimited volume without specific distance requirements from the hull.",
+    "correct": "A"
+  },
+  {
+    "q": "Which category of hazardous liquid substances at sea includes substances that are not allowed to be discharged into the sea under any circumstances due to their significant risk to the environment and human health?",
+    "A": "Category X",
+    "B": "Category A includes only solid substances and does not apply to liquids.",
+    "C": "Category Y",
+    "D": "Category Z includes substances that also pose a significant risk to the marine environment but are less strictly regulated.",
+    "correct": "A"
+  },
+  {
+    "q": "What measures have been implemented to protect the coral structures of Saba Bank from damage due to anchoring?",
+    "A": "There are no restrictions on anchoring in Saba Bank as it is a designated shipping route.",
+    "B": "Anchoring is prohibited throughout the entire region.",
+    "C": "Anchoring is permitted in certain areas of Saba Bank but restricted during certain months.",
+    "D": "Anchoring is allowed in the deeper waters of Saba Bank.",
+    "correct": "B"
+  },
+  {
+    "q": "What are the main ecological consequences of prolonged drought conditions in areas dependent on river systems for water?",
+    "A": "Drought only affects agricultural production, with no significant impact on local ecosystems or communities.",
+    "B": "Drought conditions are solely caused by human activities such as deforestation and industrial pollution.",
+    "C": "Drought threatens local communities, biodiversity, and the stability of entire ecosystems.",
+    "D": "Drought primarily contributes to flooding, impacting river systems significantly.",
+    "correct": "C"
+  },
+  {
+    "q": "If drops, leaks or spills of oils are noticed on the deck or inside hull or superstructure, everyone should:",
+    "A": "No obligations",
+    "B": "On the end of the work to inform the bosun",
+    "C": "Oblige to clean without disturbing other crew rest ",
+    "D": "Immediately notify OOW or superior and take measures to stop the leak, prevent the spread of the spill",
+    "correct": "D"
+  },
+  {
+    "q": "Which procedure is most critical for preventing oil spills during cargo operations?",
+    "A": "Monitoring the oil flow is important, but stopping cargo operations entirely when a leak is detected is sufficient to prevent spills.",
+    "B": "Ensuring that no oil escapes into the sea by monitoring the flow of oil, pipelines, and valves.",
+    "C": "Oil spills are primarily caused by oil being released due to weather conditions rather than operational errors.",
+    "D": "It is acceptable to leave deck scuppers unplugged during cargo operations as they are used for drainage.",
+    "correct": "B"
+  },
+  {
+    "q": "What is the primary purpose of Part I of the Oil Record Book?",
+    "A": "To cover engine‑room operations, including bunkering, discharge of bilge water through the Oily Water Separator, and ballast‑water management.",
+    "B": "Part I is primarily concerned with the maintenance of engine machinery and fuel consumption records.",
+    "C": "To document all operations involving oil without delay, including cargo and ballast operations.",
+    "D": "Part I focuses exclusively on cargo loading and unloading activities.",
+    "correct": "A"
+  },
+  {
+    "q": "Which of the following regions is designated as a special area under MARPOL Annex V, where strict garbage discharge rules apply due to ecological vulnerability?",
+    "A": "The North Sea, where some forms of garbage discharge are still allowed.",
+    "B": "The Mediterranean Sea",
+    "C": "The special areas under Annex V have no restrictions on garbage discharge due to their high water exchange rates.",
+    "D": "The Arctic Region, which has no maritime pollution regulations.",
+    "correct": "B"
+  },
+  {
+    "q": "The dangerous cargoes as per IMDG code are classified in:",
+    "A": "groups X, Y, Z",
+    "B": "Classes from 1 to 9",
+    "C": "groups A, B, C, D",
+    "D": "As per name list",
+    "correct": "B"
+  },
+  {
+    "q": "Which factor directly influences the amount of sulfur oxides emitted from ships?",
+    "A": "The sulfur content of the marine fuel used in combustion.",
+    "B": "The temperature at which the fuel is burned during the combustion process.",
+    "C": "Higher quality marine fuels do not influence sulfur oxide emissions as they contain more sulfur.",
+    "D": "The type of engine utilized in the ships that affects combustion efficiency.",
+    "correct": "A"
+  },
+  {
+    "q": "What are the conditions under which bilge water from ships over 400 gross tons can be discharged at sea?",
+    "A": "Bilge water can be discharged at any time as long as the oil content is controlled by ODME-type equipment.",
+    "B": "The ship must be underway, oil content must be below 15 ppm, and the oily-water-separation equipment must remain fully functional after the discharge.",
+    "C": "Ships below 400 GT must have oil content below 5 ppm to discharge bilge water at sea.",
+    "D": "Discharge of bilge water from ships over 400 GT is allowed only if the ship is moored at port.",
+    "correct": "B"
+  },
+  {
+    "q": "International Sewage Pollution Prevention Certificate (ISPPC)is required by:",
+    "A": "MARPOL Annex II",
+    "B": "MARPOL Annex VI",
+    "C": "MARPOL Annex I",
+    "D": "MARPOL Annex IV",
+    "correct": "D"
+  },
+  {
+    "q": "Under which conditions must ships meeting the D-1 ballast water exchange standard perform ballast water exchange?",
+    "A": "Ballast water exchange must occur in areas where water depth exceeds 200 meters and distance from nearest land exceeds 200 nautical miles.",
+    "B": "Ballast water exchange is only allowed in waters less than 50 meters deep.",
+    "C": "Ships can conduct ballast water exchange anywhere as long as they discharge open ocean water.",
+    "D": "Ballast water exchange can occur in coastal areas as long as the depth is over 200 meters, regardless of distance from shore.",
+    "correct": "A"
+  },
+  {
+    "q": "How does large‑scale deforestation impact global carbon dioxide emissions?",
+    "A": "Deforestation helps reduce carbon dioxide emissions because it allows for more agricultural land which can absorb carbon.",
+    "B": "Deforestation increases emissions only because of the burning of timber during land clearing operations.",
+    "C": "Large-scale deforestation significantly contributes to global carbon dioxide emissions by reducing the number of trees that can absorb CO₂.",
+    "D": "Large-scale deforestation has no significant impact on global carbon dioxide emissions since the remaining vegetation compensates for the loss of trees.",
+    "correct": "C"
+  },
+  {
+    "q": "What distinguishes black water from grey water on ships?",
+    "A": "Black water contains only organic waste and is rarely harmful, whereas grey water is heavily contaminated.",
+    "B": "Black water includes sewage from toilets and medical spaces and is subject to stricter treatment regulations.",
+    "C": "All wastewater from a ship is treated equally regardless of its type and composition.",
+    "D": "Grey water is primarily industrial wastewater and poses less environmental risk.",
+    "correct": "B"
+  },
+  {
+    "q": "Which ships are required to monitor and report their CO₂ emissions according to the EU MRV Regulation?",
+    "A": "Commercial ships above 5,000 gross tonnage that call at European ports.",
+    "B": "All commercial ships regardless of gross tonnage that operate in the EU.",
+    "C": "Only passenger ships are required to monitor and report CO₂ emissions under the EU MRV Regulation.",
+    "D": "Only ships registered in EU member states must report their CO₂ emissions.",
+    "correct": "A"
+  },
+  {
+    "q": " Garbage Record Book is required by:",
+    "A": "SOLAS convention",
+    "B": "MARPOL Annex V",
+    "C": "MARPOL Annex IV",
+    "D": "MARPOL Annex III",
+    "correct": "B"
+  },
+  {
+    "q": "Which of the following conventions aims to minimize pollution from ships by establishing regulations against dumping and accidental spillage?",
+    "A": "STCW - The International Convention on Standards of Training, Certification and Watchkeeping for Seafarers focuses solely on training without addressing pollution issues.",
+    "B": "SOLAS - The International Convention for the Safety of Life at Sea, which addresses safety standards in merchant ships.",
+    "C": "MARPOL - The International Convention for the Prevention of Pollution from Ships.",
+    "D": "ISM Code - The International Safety Management Code provides standards for ship management but does not specifically target pollution prevention.",
+    "correct": "C"
+  },
+  {
+    "q": "Under what circumstances must all vessel owners comply with MARPOL Annex VI regulations?",
+    "A": "Only ships registered in countries that ratified Annex VI are required to comply with its regulations when in international waters.",
+    "B": "When entering waters of Party states, as all ships will undergo Port State Control inspections.",
+    "C": "Only merchant ships need to comply with MARPOL Annex VI, excluding other vessel types like drilling rigs or platforms.",
+    "D": "Ships of non-Party states have no obligations under MARPOL Annex VI and are exempt from inspections.",
+    "correct": "B"
+  },
+  {
+    "q": "What is the maximum allowable trim by the stern for a ship to ensure proper steering and stability during a voyage?",
+    "A": "The trim by the stern can be more than 0.015 × LBP if the ship is in calm water.",
+    "B": "2 + 0.02 × LBP",
+    "C": "0.015 × LBP",
+    "D": "The trim by the stern should be less than 0.01 × LBP for maximum stability.",
+    "correct": "C"
+  },
+  {
+    "q": "What adaptation do mussels use to withstand strong wave action on rocky shores?",
+    "A": "Mussels have streamlined shells to reduce drag from waves.",
+    "B": "Strong muscular feet to cling to rocks.",
+    "C": "Mussels burrow into the sediment to avoid desiccation during low tide.",
+    "D": "Byssal threads to anchor themselves firmly.",
+    "correct": "D"
+  },
+  {
+    "q": "What ecological consequence arises from the accumulation of dissolving chemicals in the food web?",
+    "A": "They immediately cause toxic reactions in fish and zooplankton when introduced into the ocean.",
+    "B": "They lead to long‑term ecological consequences for fish and filter-feeding organisms such as mussels and crustaceans.",
+    "C": "Dissolving chemicals only affect the organisms at the surface of the water and do not penetrate deeper levels.",
+    "D": "Dissolving chemicals primarily enhance the growth of phytoplankton, which benefits the marine food web.",
+    "correct": "B"
+  },
+  {
+    "q": "The International Oil Pollution Prevention Certificate (IOPPC) is required by:",
+    "A": "MARPOL Annex II",
+    "B": "The Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships ",
+    "C": "International Convention on the Control of the ship's anti-fouling systems",
+    "D": "MARPOL Annex I",
+    "correct": "D"
+  },
+  {
+    "q": "What is the required minimum slop-tank capacity as a percentage of the ship’s cargo volume for oil tankers over 150 deadweight tons?",
+    "A": "The slop-tank capacity can vary based on the size of the ship, with smaller ships requiring less capacity than larger ones.",
+    "B": "At least 3% of the ship’s cargo volume",
+    "C": "At least 2% of the ship’s cargo volume",
+    "D": "Slop tanks are only needed for oil tankers transporting hazardous materials.",
+    "correct": "B"
+  },
+  {
+    "q": "Who on board can autorize garbage disposal into the sea",
+    "A": "Only the Master",
+    "B": "The bosun",
+    "C": "The authorized person as per Garbage Management Plan",
+    "D": "The OOW",
+    "correct": "C"
+  },
+  {
+    "q": "What kind of pollution address MARPOL annex VI",
+    "A": "Of the sea with plastics",
+    "B": "Of the sea with gray and brown water / sewage",
+    "C": "Of the sea with organic oils",
+    "D": "Of the air with ship emitted gases",
+    "correct": "D"
+  },
+  {
+    "q": "What type of substances is categorized as low-risk in the marine environment?",
+    "A": "Substances that are completely safe for the marine environment or to human health.",
+    "B": "Substances that present only a minor hazard to the marine environment or to human health.",
+    "C": "Substances that are highly toxic to the marine environment or to human health.",
+    "D": "Substances that are not regulated under any conditions.",
+    "correct": "B"
+  },
+  {
+    "q": "What kind of pollution address MARPOL annex VI",
+    "A": "Of the sea with plastics",
+    "B": "Of the sea with gray and brown water / sewage",
+    "C": "Of the sea with organic oils",
+    "D": "Of the air with ship emitted gases",
+    "correct": "D"
+  },
+  {
+    "q": "How does anthropogenic noise impact communication and behavior in marine mammals, particularly cetaceans?",
+    "A": "Anthropogenic noise disrupts communication among marine species, particularly cetaceans, affecting their reproduction and migration.",
+    "B": "Marine mammals are unaffected by anthropogenic noise and can thrive in noisy environments.",
+    "C": "Cetaceans use anthropogenic noise as a form of communication to coordinate movements and behaviors.",
+    "D": "Anthropogenic noise improves communication among marine mammals, facilitating their reproduction and migration.",
+    "correct": "A"
+  },
+  {
+    "q": "What must be included in transport documentation for harmful substances to ensure compliance with international standards?",
+    "A": "A certificate confirming that the cargo has been properly packaged, labelled, and secured.",
+    "B": "A label indicating that the cargo is a Marine Pollutant to prevent misidentification.",
+    "C": "Only the technical name of the substance is necessary for transport documentation.",
+    "D": "A safety data sheet that is not required under MARPOL Annex III regulations.",
+    "correct": "A"
+  },
+  {
+    "q": "What ecological role do sea otters play in maintaining the health of kelp forests?",
+    "A": "They are primarily responsible for the growth rate of kelp by providing nutrients as they feed.",
+    "B": "They contribute to kelp forest health by increasing water temperature, which helps kelp grow faster.",
+    "C": "They help control sea urchin populations, preventing overgrazing of kelp.",
+    "D": "They directly graze on kelp, leading to healthier kelp forests by reducing competition among kelp species.",
+    "correct": "C"
+  },
+  {
+    "q": "Which statement best describes the role of oceans on our planet?",
+    "A": "More than two-thirds of Earth’s surface is water, making the oceans a fundamental part of life.",
+    "B": "The oceans are not important for social and economic development of coastal populations.",
+    "C": "The oceans only play a minor role in shaping our climate and weather despite covering most of the Earth's surface.",
+    "D": "The oceans have no significant impact on the resources we rely on daily.",
+    "correct": "A"
+  },
+  {
+    "q": "Garbage Receipt is:",
+    "A": "Receipt for the quantities by categories given ashore to garbage collector ",
+    "B": "Invoice for garbage given ashore",
+    "C": "Outdated medical receipt ",
+    "D": "Outdated trash receipt",
+    "correct": "A"
+  },
+  {
+    "q": "What kind of pollution address MARPOL Annex II:",
+    "A": "Harmful substances carried by sea in packed form",
+    "B": "noxious liquid substances in bulk",
+    "C": "Crude Oil products",
+    "D": "Harmful gases",
+    "correct": "B"
+  },
+  {
+    "q": "What is the primary reason ships use seawater as ballast?",
+    "A": "Ships use rocks as ballast because they are more effective than seawater.",
+    "B": "It is the cheapest and most easily available material for stability.",
+    "C": "Seawater is used to make ships lighter when they are carrying cargo.",
+    "D": "Ballast water is only used to keep ships afloat during storms.",
+    "correct": "B"
+  },
+  {
+    "q": "What ecological consequence results from bioaccumulation in marine food webs?",
+    "A": "It only affects individual species without impacting the larger ecosystem.",
+    "B": "Bioaccumulation increases fish populations due to higher concentrations of food sources.",
+    "C": "Bioaccumulation only occurs in freshwater organisms and does not affect marine species.",
+    "D": "It disrupts the balance of the entire ecosystem by moving toxins upward through the food web.",
+    "correct": "D"
+  },
+  {
+    "q": "What is a primary reason the Galápagos Archipelago is termed a \"living laboratory\" for observing evolutionary processes?",
+    "A": "Because it contains the largest variety of species found in a single habitat.",
+    "B": "Because it allows scientists to observe evolutionary processes in real time.",
+    "C": "Because it is a controlled environment for breeding and testing species.",
+    "D": "Because it has no human impact, making it an ideal ecosystem for study.",
+    "correct": "B"
+  },
+  {
+    "q": "Which of the following statements best describes the impact of plastic pollution on marine ecosystems?",
+    "A": "Plastic pollution primarily benefits marine animals by providing them with alternative food sources, improving their nutrition.",
+    "B": "Plastic pollution threatens marine animals by causing them to ingest plastic instead of food, disrupting food webs and harming fish, seabirds, and marine mammals.",
+    "C": "Plastic pollution has no significant effect on marine ecosystems since it breaks down quickly into harmless substances.",
+    "D": "Plastic pollution is mainly caused by increased fishing activities and has no relation to waste management practices.",
+    "correct": "B"
+  },
+  {
+    "q": "What are the requirements for ships over 100 GT regarding garbage management and informational placards under MARPOL Annex V?",
+    "A": "They must carry a Garbage Management Plan and display informational placards on garbage disposal rules in the ship's working language and English, French, or Spanish for international voyages.",
+    "B": "They only need to display garbage disposal placards in the ship's working language, without any requirement for additional languages for international voyages.",
+    "C": "Only vessels certified to carry more than 50 people need to have a Garbage Management Plan.",
+    "D": "Ships must have waste management systems approved by the country's flag state but are not required to have a designated officer for implementation.",
+    "correct": "A"
+  },
+  {
+    "q": "List of hazard materials on board ship is required by:",
+    "A": "The Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships",
+    "B": "MARPOL convention",
+    "C": "International Convention for Ballast Water Management",
+    "D": "International Convention on the Control of the ship's anti-fouling systems",
+    "correct": "A"
+  },
+  {
+    "q": "What mechanisms contribute to the depletion of the Earth's ozone layer by ozone depleting substances?",
+    "A": "Ozone depleting substances react with ozone molecules in the stratosphere, breaking them down.",
+    "B": "Ozone depleting substances accumulate in the troposphere, leading to an increase in ozone levels due to interactions with other gases.",
+    "C": "Ozone depleting substances include carbon dioxide and methane, which contribute to global warming but not to ozone depletion.",
+    "D": "Ozone depleting substances are primarily responsible for the creation of new ozone molecules in the stratosphere.",
+    "correct": "A"
+  },
+  {
+    "q": "What is one major contribution of the fishing industry to economies worldwide?",
+    "A": "It provides income for entire communities.",
+    "B": "It solely supports the economies of developed countries.",
+    "C": "Fishing only benefits coastal and island countries.",
+    "D": "The fishing industry is primarily focused on recreational fishing rather than trade.",
+    "correct": "A"
+  },
+  {
+    "q": "Which mechanism explains the gradual reduction of air pollution from shipping in Emission Control Areas (ECAs)?",
+    "A": "The establishment of strict limits on sulfur and nitrogen emissions in ECAs helps to reduce air pollution gradually over time.",
+    "B": "The introduction of Emission Control Areas eliminates all types of emissions from ships immediately.",
+    "C": "Emissions from ships do not affect air quality because they are released far from populated areas.",
+    "D": "Shipping significantly improves air quality by reducing the need for fuel consumption during operations.",
+    "correct": "A"
+  },
+  {
+    "q": "How do rising sea levels primarily affect coastal ecosystems and human societies?",
+    "A": "They increase the likelihood of coastal flooding, erosion, and the intrusion of saltwater into freshwater supplies, threatening agriculture and drinking water.",
+    "B": "Rising sea levels lead to more extreme weather conditions globally, causing less predictable weather patterns.",
+    "C": "They cause immediate submersion of all low-lying coastal areas, making them uninhabitable overnight.",
+    "D": "Rising sea levels will only affect marine life and have little impact on human populations.",
+    "correct": "A"
+  },
+  {
+    "q": "What is the primary environmental concern associated with plastic pollution in oceans?",
+    "A": "Plastic biodegrades slowly, mostly disappearing within a few decades and causing minimal harm to marine ecosystems.",
+    "B": "Plastic does not biodegrade and can last for centuries in the environment while harming marine life.",
+    "C": "Plastic breaks down completely into harmless substances that do not affect marine organisms over time.",
+    "D": "Plastic pollution is primarily caused by the overfishing of marine resources and does not significantly impact the environment.",
+    "correct": "B"
+  },
+  {
+    "q": "What proportion of the world's natural gas comes from offshore deposits?",
+    "A": "About one-third of the world's natural gas is sourced from coastal areas, such as continental shelves.",
+    "B": "Around half of all oil resources are found in offshore deposits.",
+    "C": "Around half of all natural gas comes from the sea.",
+    "D": "A significant amount of natural gas is extracted from terrestrial sources rather than offshore deposits.",
+    "correct": "C"
+  },
+  {
+    "q": "What is the main reason that top predators, such as tuna, have smaller biomass compared to primary producers like phytoplankton in marine food chains?",
+    "A": "Top predators rely solely on the energy provided by primary producers without any energy loss.",
+    "B": "Approximately 90% of energy is lost as heat or waste at each trophic level.",
+    "C": "Tuna and other top predators consume phytoplankton directly, which allows them to grow in abundance.",
+    "D": "Top predators have smaller biomass because they require more energy than primary producers to survive.",
+    "correct": "B"
+  },
+  {
+    "q": "Oil Record Book is required by:",
+    "A": "MARPOL convention",
+    "B": "MARPOL Annex I",
+    "C": "MARPOL Annex IV",
+    "D": "MARPOL Annex V",
+    "correct": "B"
+  },
+  {
+    "q": "Garbage Management Plan is required by:",
+    "A": "MARPOL Annex II",
+    "B": "MARPOL Annex I",
+    "C": "MARPOL Annex IV",
+    "D": "MARPOL Annex V",
+    "correct": "D"
+  },
+  {
+    "q": "What must a ship possess in order to transport specific chemical cargoes safely?",
+    "A": "A Certificate of Fitness that lists the products the ship is allowed to carry.",
+    "B": "A license issued by the port authority that allows the ship to carry cargoes of any kind.",
+    "C": "A general approval from the International Maritime Organization that covers all types of cargoes on board.",
+    "D": "Once a ship is approved for one type of chemical cargo, it can carry any other chemical without further certification.",
+    "correct": "A"
+  },
+  {
+    "q": "SOPEP room stores:",
+    "A": "Materials for cleaning and hygiene",
+    "B": "Materials for cleaning and collecting spilled oil products",
+    "C": "Materials for labeling dangerous goods",
+    "D": "Spare parts and materials for sewage plant",
+    "correct": "B"
+  },
+  {
+    "q": "Which component of the Oil Discharge Monitoring and Control System (ODME) is responsible for shutting off the discharge when oil content exceeds legal limits?",
+    "A": "Oil-content sensor is responsible for shutting off the discharge.",
+    "B": "Overboard valve control",
+    "C": "Computer unit",
+    "D": "Flow sensor",
+    "correct": "B"
+  },
+  {
+    "q": "What are the conditions set by MARPOL Annex II for the discharge of noxious liquid substances from ships?",
+    "A": "Ships can often discharge these substances much closer to land under certain conditions.",
+    "B": "The concentrations allowed during discharge must comply with specific criteria and ships must be at least twelve nautical miles from land.",
+    "C": "Many ships are permitted to discharge chemical residues directly into the ocean due to maritime laws.",
+    "D": "MARPOL Annex II allows complete discharge of noxious substances as long as the ship is equipped with proper disposal technology.",
+    "correct": "B"
+  },
+  {
+    "q": "What is one of the main missions of the International Maritime Organization (IMO)?",
+    "A": "To ensure that maritime transport is primarily focused on reducing costs to the shipping industry.",
+    "B": "The IMO aims to eliminate all forms of shipping emissions regardless of economic implications.",
+    "C": "The IMO prioritizes economic growth above all other aspects of maritime transport.",
+    "D": "To ensure that maritime transport is safe, secure, efficient, and environmentally responsible.",
+    "correct": "D"
+  },
+  {
+    "q": "SOPEP ( Shipboard Oil Pollution Emergency Plan ) is required by:",
+    "A": "MARPOL convention",
+    "B": "MARPOL Annex I",
+    "C": "MARPOL Annex II",
+    "D": "MARPOL Annex III",
+    "correct": "B"
+  },
+  {
+    "q": "How do rising ocean temperatures affect global weather patterns?",
+    "A": "They only affect regions near the coast, leaving inland areas unchanged.",
+    "B": "They increase evaporation rates, leading to more intense cloud formation and heavier rainfall.",
+    "C": "They cause a decrease in the frequency of storms and hurricanes globally.",
+    "D": "They are responsible for creating cooler temperatures in coastal regions.",
+    "correct": "B"
+  },
+  {
+    "q": "For labeling of dangerous good pack/container is used:",
+    "A": "Free form label with warning and danger information",
+    "B": "An picture / icon showing the danger",
+    "C": "Warning text.",
+    "D": "Colored diamond shape label with the number showing DG class",
+    "correct": "D"
+  },
+  {
+    "q": "Which of the following best describes the ecological role of seagrass meadows in coastal marine environments?",
+    "A": "Seagrass meadows provide critical nursery habitats for juvenile fish and invertebrates while stabilizing the seabed and improving water clarity.",
+    "B": "Seagrasses are not true plants and rely on symbiotic relationships with algae for nourishment instead of photosynthesis.",
+    "C": "Seagrass meadows are mainly composed of seaweeds that float on the surface and provide shade to marine life.",
+    "D": "Seagrass meadows primarily serve to reduce coastal erosion by their presence without significantly affecting local fish populations.",
+    "correct": "A"
+  },
+  {
+    "q": "What role does record keeping play in the implementation of the Ship Energy Efficiency Management Plan (SEEMP)?",
+    "A": "Record keeping is essential for post-planning evaluation and improving the SEEMP.",
+    "B": "Record keeping primarily serves to document the initial planning stage of the SEEMP.",
+    "C": "Record keeping is only necessary for the initial establishment of SEEMP and not after implementation.",
+    "D": "Record keeping is not important as the SEEMP relies solely on the roles of stakeholders to meet energy efficiency.",
+    "correct": "A"
+  },
+  {
+    "q": "What distinguishes Hazardous and Noxious Substances (HNS) from regular chemical substances during maritime transport?",
+    "A": "Hazardous and Noxious Substances (HNS) are exclusively human-made, whereas regular chemicals can also be natural.",
+    "B": "Hazardous and Noxious Substances (HNS) may have acute or long-term ecological and health impacts, unlike regular chemicals.",
+    "C": "All chemicals released during maritime transport are harmful regardless of their classification.",
+    "D": "Hazardous and Noxious Substances (HNS) are only dangerous during their usage in agriculture, not during transport.",
+    "correct": "B"
+  },
+  {
+    "q": "What requirement was introduced by Annex I of MARPOL to enhance the safety of tankers carrying oil?",
+    "A": "All existing tankers must be retrofitted with double hulls regardless of condition.",
+    "B": "Only oil tankers operating in special areas need to have double hulls.",
+    "C": "All new tankers must be built with double hulls.",
+    "D": "All ships carrying any cargo must have double hulls for safety.",
+    "correct": "C"
+  },
+  {
+    "q": "Garbage on board is collected and stored in:",
+    "A": "Single container on weather deck",
+    "B": "Inside incinerator room ",
+    "C": "Separated by categories in plastic bags in colored containers in Garbage Room as per Garbage Management Plan",
+    "D": "Inside empty rooms",
+    "correct": "C"
+  },
+  {
+    "q": "Which of the following correctly describes the designation of Special Areas under the MARPOL Convention?",
+    "A": "The designation of Special Areas occurs automatically in all highly trafficked shipping regions without specific assessments required.",
+    "B": "Special Areas are only determined by international treaties related to marine biodiversity, disregarding the specific measures of MARPOL.",
+    "C": "The designation of Special Areas is carried out by the IMO Marine Environment Protection Committee (MEPC) after assessing environmental risks and the sensitivity of local flora and fauna.",
+    "D": "Special Areas are only designated based on the density of ship traffic, without considering environmental risks.",
+    "correct": "C"
+  },
+  {
+    "q": "The noxious liquid substances are divided in categories:",
+    "A": "From 1 to 9",
+    "B": "X, Y, Z",
+    "C": "A, B, C, D",
+    "D": "I, II, III, IV, V",
+    "correct": "C"
+  },
+  {
+    "q": "How does energy efficiency contribute to sustainable development in businesses?",
+    "A": "It helps companies save money, protects ecosystems, and supports a cleaner, more responsible way of using the planet’s resources.",
+    "B": "It significantly increases energy usage, which can lead to higher operational costs and environmental damage.",
+    "C": "Energy efficiency is solely about reducing energy consumption without regard to operational effectiveness or cost savings.",
+    "D": "Increased energy efficiency leads to a reduction in overall production capacity for industries and shipping.",
+    "correct": "A"
+  },
+  {
+    "q": "Which type of marine pollution incident typically requires a longer response time due to the complexity of safety assessments and specialized equipment?",
+    "A": "Oil spills require a longer response time than hazardous chemical spills due to complexity in their assessment.",
+    "B": "Hazardous chemical spills require 3-5 times longer response time than oil spills.",
+    "C": "Hazardous chemical spills require a shorter response time than oil spills due to their complexity.",
+    "D": "Marine debris incidents typically require longer response times due to weather conditions.",
+    "correct": "B"
+  },
+  {
+    "q": "Which requirement is mandated for all ships of 500 GT and above that call at a port in the EEA under the EU Ship Recycling Regulation?",
+    "A": "Only ships that are EU-flagged are required to carry an IHM on board.",
+    "B": "They must carry a valid, certified Inventory of Hazardous Materials (IHM) on board.",
+    "C": "All ships must have a special permit to enter any port in the EEA regardless of their size.",
+    "D": "They must hold a certificate proving compliance with the Hong Kong Convention only if they are EU-flagged.",
+    "correct": "B"
+  },
+  {
+    "q": "Which cargo category poses an immediate safety assessment and containment requirement due to its hazardous nature?",
+    "A": "Food products are hazardous and require immediate containment.",
+    "B": "Automotive parts",
+    "C": "Industrial chemicals",
+    "D": "Consumer electronics",
+    "correct": "C"
+  },
+  {
+    "q": "What is the primary reason sea turtles and seabirds ingest plastic materials?",
+    "A": "They ingest plastic because they are unable to find any food in their environment.",
+    "B": "They mistakenly identify plastic as their natural food, such as jellyfish and fish roe.",
+    "C": "Marine animals consume plastic due to the presence of artificial chemicals in their natural habitats.",
+    "D": "Sea turtles and seabirds eat plastic because they are attracted to its bright colors, not because they confuse it with food.",
+    "correct": "B"
+  },
+  {
+    "q": "What would most likely occur if shipping emissions continue to rise despite the implementation of MARPOL Annex VI's regulations?",
+    "A": "Human health and ecosystems would face increasingly severe impacts due to worsening air quality and pollution.",
+    "B": "Shipping emissions would eventually cause sudden, dramatic damage to coastal ecosystems, similar to major accidents.",
+    "C": "Continued rising emissions would have no significant impact due to environmental resilience and adaptation mechanisms.",
+    "D": "The effects of shipping emissions from ships can be easily noticed and addressed immediately after they occur.",
+    "correct": "A"
+  },
+  {
+    "q": "What determines the persistence and environmental impact of heavy petroleum products in marine ecosystems?",
+    "A": "Heavy petroleum products break down much more slowly and can persist in the ocean for a long time, contaminating shorelines and sediments.",
+    "B": "Heavy petroleum products break down quickly and do not remain in the ocean for long periods, minimizing their environmental impact.",
+    "C": "Heavy petroleum products naturally clean themselves through chemical reactions with water and sunlight, reducing their environmental harm.",
+    "D": "Heavy petroleum products evaporate quickly into the atmosphere, much like light petroleum products, and thus do not pose a significant risk to the environment.",
+    "correct": "A"
+  },
+  {
+    "q": "What are the primary sources of oil pollution in marine environments?",
+    "A": "Tanker accidents and everyday ship operations such as illegal discharges and leaks.",
+    "B": "Agricultural runoff and plastic waste are the main contributors to marine oil pollution.",
+    "C": "Only tanker accidents contribute to oil pollution in the oceans.",
+    "D": "Oil pollution is solely caused by natural seeps from the seabed.",
+    "correct": "A"
+  },
+  {
+    "q": "What measures have been implemented to protect the Sabana–Camagüey PSSA while allowing maritime activity?",
+    "A": "The Sabana–Camagüey PSSA does not include any restrictions for vessels, as it is primarily a recreational area.",
+    "B": "Only a core protected area has been designated, allowing unrestricted maritime traffic in surrounding zones.",
+    "C": "Traffic-separation schemes have been established around its perimeter, and a core protected area has been designated that ships must avoid entirely.",
+    "D": "Maritime industry operations have been prioritized over ecological protection in the Sabana–Camagüey PSSA.",
+    "correct": "C"
+  },
+  {
+    "q": "What was one of the significant environmental impacts of the Industrial Revolution?",
+    "A": "The Industrial Revolution had no impact on biodiversity or the climate.",
+    "B": "Pollution only affected local environments around factories and industrial sites.",
+    "C": "Pollution began affecting the atmosphere, oceans, climate, and biodiversity on a global scale.",
+    "D": "The Industrial Revolution led to an immediate increase in food production without any negative environmental consequences.",
+    "correct": "C"
+  },
+  {
+    "q": "What is the main advantage of designating the Paracas area as a Particularly Sensitive Sea Area (PSSA)?",
+    "A": "It helps safeguard both the natural environment and the cultural heritage of the region while maintaining safe navigation.",
+    "B": "It protects only the marine wildlife while disregarding cultural heritage concerns.",
+    "C": "Designating the Paracas area as a PSSA restricts all types of human activities, including fishing and tourism.",
+    "D": "The PSSA designation primarily aims to limit fishing activities to preserve marine biodiversity.",
+    "correct": "A"
+  },
+  {
+    "q": "What is the primary factor contributing to oil pollution in the sea from shipping operations?",
+    "A": "Accidental oil spills during severe weather conditions.",
+    "B": "Most oil pollution comes from large tanker accidents rather than everyday operations.",
+    "C": "Everyday operational discharges from ships.",
+    "D": "Marine oil pollution is primarily caused by land runoff and industrial discharge.",
+    "correct": "C"
+  },
+  {
+    "q": "What is the current global limit for fuel sulfur content as established by MARPOL Annex VI?",
+    "A": "0.50% m/m (mass by mass) since January 1, 2020",
+    "B": "0.10% m/m (mass by mass) since January 1, 2015",
+    "C": "The global sulfur limit was 3.50% until recently without any prior limits in designated areas.",
+    "D": "The global sulfur limit is 0.75% m/m (mass by mass) since January 1, 2020.",
+    "correct": "A"
+  },
+  {
+    "q": "Why marine internal combustion engines emit nitrogen oxides (NOx).",
+    "A": "The air contains nitrogen",
+    "B": "marine heavy fuel contains nitrogen",
+    "C": "The engine lubrication oils contains nitrogen",
+    "D": "marine disel oil contains nitrogen",
+    "correct": "A"
+  },
+  {
+    "q": "How does the hull condition of a ship affect the extent of marine fouling it experiences?",
+    "A": "A smooth hull reduces the likelihood of barnacles but increases growth of algae.",
+    "B": "A rough and slow-moving hull is more prone to marine fouling.",
+    "C": "Marine fouling is solely caused by the species present in the water and not influenced by the ship's hull condition.",
+    "D": "Marine fouling can only occur in tropical waters with high temperatures and nutrient levels.",
+    "correct": "B"
+  },
+  {
+    "q": "What is the primary condition under which ships are exempt from the ban on heavy fuel oil usage in Arctic waters according to MARPOL Annex I amendments?",
+    "A": "All ships operating in Arctic waters are completely banned from using any form of fuel.",
+    "B": "Ships engaged in essential operations such as ensuring the safety of navigation and search-and-rescue missions are exempt from the ban.",
+    "C": "Ships operating in Arctic waters may use heavy fuel oils if they are equipped with advanced safety features.",
+    "D": "Only vessels over a certain size are permitted to carry heavy fuel oils in Arctic waters.",
+    "correct": "B"
+  },
+  {
+    "q": "Garbage on board is collected and stored in:",
+    "A": "Single container on weather deck",
+    "B": "Inside incinerator room ",
+    "C": "Separated by categories in plastic bags in colored containers in Garbage Room as per Garbage Management Plan",
+    "D": "Inside empty rooms",
+    "correct": "C"
+  },
+  {
+    "q": "Oil Record Book is required for:",
+    "A": "All tankers bigger than 150 tons and all other ships bigger than 400 tons",
+    "B": "All ships",
+    "C": "All tankers bigger than 100 tons and all other ships bigger than 300 tons",
+    "D": "All tankers",
+    "correct": "A"
+  },
+  {
+    "q": "Which type of hazardous chemical is specifically designed to kill living organisms?",
+    "A": "Pesticides and biocides",
+    "B": "Hazardous chemicals used in industry",
+    "C": "Chemicals that are only flammable",
+    "D": "All hazardous chemicals are always toxic to humans",
+    "correct": "A"
+  },
+  {
+    "q": "What can be inferred about the relationship between EEOI and the effectiveness of the SEEMP in maritime operations?",
+    "A": "EEOI measures only the distance traveled by a ship without considering cargo capacity or fuel consumption.",
+    "B": "EEOI is a critical indicator used to monitor the effectiveness of the SEEMP based on the fuel consumption of a ship during voyages.",
+    "C": "EEOI is primarily used to determine the cargo capacity of a ship rather than its fuel efficiency during voyages.",
+    "D": "The effectiveness of SEEMP is solely based on the number of crew members managing the ship's operations.",
+    "correct": "B"
+  },
+  {
+    "q": "What is the requirement for discharging food waste that has not been comminuted or ground from ships operating outside special areas?",
+    "A": "It may be discharged while en route and not less than 12 nautical miles from the nearest land.",
+    "B": "Food waste that has not been comminuted or ground can be discharged anywhere outside special areas without restrictions.",
+    "C": "It may be discharged while en route as close as 6 nautical miles from the nearest land.",
+    "D": "Discharging food waste is allowed at any distance from land as long as it is done at sea.",
+    "correct": "A"
+  },
+  {
+    "q": "The amount of sulfur oxides (oxides) SOx emitted by marine internal combustion engines depends on:",
+    "A": "The Sulfur content in marine fuels",
+    "B": "The lubricating oil type",
+    "C": "The eco working operation mode",
+    "D": "Improper engine operation",
+    "correct": "A"
+  },
+  {
+    "q": "As per International Convention for Ballast Water Management, invasive species are:",
+    "A": "Species at the top of the food chains",
+    "B": "Which, finding a new habitat begin to mass reproduce and permanently inhabit the area and dislodge the local species",
+    "C": "Organisms that can only be destroyed by chemical substances",
+    "D": "Plankton destroying organisms",
+    "correct": "B"
+  },
+  {
+    "q": "Which initial information is necessary for the effective assessment of a pollutant spill?",
+    "A": "The only information needed is the name of the pollutant and its quantity.",
+    "B": "Only incident details and pollutant information are necessary for effective assessment.",
+    "C": "Initial assessment can be conducted without knowing the environmental conditions or vessel details.",
+    "D": "Vessel details, incident details, pollutant information, environmental conditions, and resources at risk are essential initial information requirements.",
+    "correct": "D"
+  },
+  {
+    "q": "What significance does the Tubbataha Reefs Natural Park hold in terms of marine biodiversity and protection measures?",
+    "A": "It serves primarily as a recreational site for tourists seeking to observe marine life and is protected through general fishing regulations.",
+    "B": "It functions as a vital source of larvae and genetic material for surrounding marine regions and is designated as a PSSA to safeguard its ecological value.",
+    "C": "It is an artificially created marine reserve with no natural significance, primarily used for commercial fishing activities.",
+    "D": "It is an important fishing ground for local communities, promoting sustainable fishing practices for economic benefits.",
+    "correct": "B"
+  },
+  {
+    "q": "What constitutes black water as defined by MARPOL Annex IV in the context of marine pollution?",
+    "A": "Sewage from industrial activities that is discharged into the sea.",
+    "B": "Sewage from ships, including waste from toilets, urinals, medical facilities, and spaces with live animals.",
+    "C": "Black water only includes clean water mixed with food waste from kitchens on ships.",
+    "D": "Only sewage from toilets and urinals is considered black water as per MARPOL Annex IV.",
+    "correct": "B"
+  },
+  {
+    "q": "Under which conditions is the Treatment Rated Capacity (TRC) of a ballast water management system deemed adequate for a vessel's operations?",
+    "A": "The TRC can be lower than the required volume as long as the system can treat some of the water during the ballasting process.",
+    "B": "The TRC must always be equal to the total volume of water the vessel needs to ballast at once to be considered adequate.",
+    "C": "If the TRC meets or exceeds the vessel's ballasting requirements, such as 2000 cubic meters per hour needed for filling, the system is adequate.",
+    "D": "The TRC is solely determined by the size of the ballast water management system, irrespective of operational requirements.",
+    "correct": "C"
+  }
+]

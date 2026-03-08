@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MEA Test</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>MEA Test</h1>
+
+<div id="menu">
+<button onclick="startTest(30)">Quick Test (30 questions)</button>
+<button onclick="startTest(380)">Full Test (380 questions)</button>
+</div>
+
+<div id="quiz" style="display:none;">
+<h2 id="questionNumber"></h2>
+<p id="questionText"></p>
+
+<div id="answers"></div>
+
+<button id="nextBtn" onclick="nextQuestion()" style="display:none;">Next</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

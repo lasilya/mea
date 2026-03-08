@@ -1,0 +1,28 @@
+body{
+font-family: Arial;
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+button{
+padding:10px 15px;
+margin:5px;
+cursor:pointer;
+}
+
+.answer{
+display:block;
+width:100%;
+text-align:left;
+}
+
+.correct{
+background:#4CAF50;
+color:white;
+}
+
+.wrong{
+background:#f44336;
+color:white;
+}
